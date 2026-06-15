@@ -1,0 +1,1371 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Noori Bangles Admin Panel</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Inter:wght@400;500;600;700;800;900&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    :root {
+      --bg: #fffaf0;
+      --white: #ffffff;
+      --cream: #fff6dd;
+      --gold-soft: #fff0b8;
+      --gold: #d4a017;
+      --gold-dark: #8a5a00;
+      --black: #111827;
+      --black-soft: #1f2937;
+      --text: #111827;
+      --body: #374151;
+      --muted: #6b7280;
+      --border: #ead9aa;
+      --green: #16a34a;
+      --red: #dc2626;
+      --blue: #2563eb;
+      --orange: #ea580c;
+    }
+
+    * {
+      box-sizing: border-box;
+      font-family: "Inter", sans-serif;
+    }
+
+    body {
+      margin: 0;
+      background:
+        radial-gradient(circle at 10% 0%, rgba(212, 160, 23, 0.16), transparent 28%),
+        linear-gradient(135deg, #ffffff, #fffaf0);
+      color: var(--text);
+    }
+
+    .brand-font {
+      font-family: "Playfair Display", serif;
+    }
+
+    .card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      box-shadow: 0 18px 45px rgba(17, 24, 39, 0.08);
+    }
+
+    .soft-card {
+      background: rgba(255, 255, 255, 0.86);
+      backdrop-filter: blur(18px);
+      border: 1px solid var(--border);
+      box-shadow: 0 20px 60px rgba(17, 24, 39, 0.08);
+    }
+
+    .form-control {
+      width: 100%;
+      background: var(--white);
+      color: var(--text);
+      border: 1px solid var(--border);
+      outline: none;
+      border-radius: 16px;
+      padding: 13px 15px;
+      font-weight: 700;
+    }
+
+    .form-control::placeholder {
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .form-control:focus {
+      border-color: var(--gold);
+      box-shadow: 0 0 0 3px rgba(212, 160, 23, 0.18);
+    }
+
+    label {
+      display: block;
+      color: var(--text);
+      font-size: 13px;
+      font-weight: 900;
+      margin-bottom: 8px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 999px;
+      font-weight: 900;
+      transition: 0.25s ease;
+      cursor: pointer;
+      border: none;
+      text-align: center;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-dark {
+      background: var(--black);
+      color: white;
+    }
+
+    .btn-dark:hover {
+      background: #000000;
+      color: white;
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, #fff1a8, #f7d77a, #d4a017);
+      color: var(--black);
+      border: 1px solid var(--gold);
+    }
+
+    .btn-white {
+      background: white;
+      color: var(--black);
+      border: 1px solid var(--border);
+    }
+
+    .btn-green {
+      background: var(--green);
+      color: white;
+    }
+
+    .btn-red {
+      background: var(--red);
+      color: white;
+    }
+
+    .btn-blue {
+      background: var(--blue);
+      color: white;
+    }
+
+    .btn-orange {
+      background: var(--orange);
+      color: white;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 999px;
+      padding: 6px 10px;
+      font-size: 11px;
+      font-weight: 900;
+      border: 1px solid var(--border);
+      background: var(--gold-soft);
+      color: var(--black);
+    }
+
+    .badge-dark {
+      background: var(--black);
+      color: white;
+      border-color: var(--black);
+    }
+
+    .badge-green {
+      background: #dcfce7;
+      color: #166534;
+      border-color: #bbf7d0;
+    }
+
+    .badge-red {
+      background: #fee2e2;
+      color: #991b1b;
+      border-color: #fecaca;
+    }
+
+    .badge-blue {
+      background: #dbeafe;
+      color: #1d4ed8;
+      border-color: #bfdbfe;
+    }
+
+    .line-clamp-2 {
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .image-preview {
+      width: 100%;
+      height: 170px;
+      object-fit: cover;
+      border-radius: 22px;
+      border: 1px solid var(--border);
+      background: var(--cream);
+    }
+
+    .product-card {
+      transition: 0.28s ease;
+    }
+
+    .product-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 26px 70px rgba(138, 90, 0, 0.15);
+    }
+
+    .mobile-bottom-space {
+      padding-bottom: 90px;
+    }
+
+    @media (max-width: 768px) {
+      .desktop-only {
+        display: none !important;
+      }
+
+      .mobile-grid {
+        grid-template-columns: 1fr !important;
+      }
+
+      .mobile-sticky-reset {
+        position: static !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Login Page -->
+  <section id="loginPage" class="min-h-screen flex items-center justify-center p-4">
+    <div class="soft-card max-w-5xl w-full rounded-[2rem] overflow-hidden grid lg:grid-cols-2">
+
+      <!-- Left Branding -->
+      <div class="bg-[#111827] p-8 md:p-12 text-white relative overflow-hidden">
+        <div class="absolute -top-24 -left-24 w-72 h-72 rounded-full blur-3xl opacity-30" style="background: var(--gold);"></div>
+        <div class="absolute -bottom-24 -right-24 w-72 h-72 rounded-full blur-3xl opacity-20" style="background: var(--gold-soft);"></div>
+
+        <div class="relative">
+          <div class="w-20 h-20 rounded-full flex items-center justify-center mb-8"
+               style="background: linear-gradient(135deg,#fff1a8,#d4a017,#8a5a00);">
+            <div class="w-16 h-16 rounded-full bg-white flex items-center justify-center">
+              <span class="brand-font text-3xl font-black text-[#111827]">NB</span>
+            </div>
+          </div>
+
+          <p class="text-sm font-black uppercase tracking-[0.25em] text-white/70">
+            Noori Bangles
+          </p>
+
+          <h1 class="brand-font text-5xl md:text-6xl font-black mt-3 leading-tight">
+            Admin Control Panel
+          </h1>
+
+          <p class="text-white/75 leading-8 mt-5 max-w-md">
+            Manage products, prices, categories, featured cards, trending cards and first appearing products.
+          </p>
+
+          <div class="grid grid-cols-2 gap-4 mt-10">
+            <div class="bg-white/10 rounded-3xl p-5 border border-white/10">
+              <h3 class="text-3xl font-black">Live</h3>
+              <p class="text-sm text-white/70 mt-1">Firebase Data</p>
+            </div>
+
+            <div class="bg-white/10 rounded-3xl p-5 border border-white/10">
+              <h3 class="text-3xl font-black">Secure</h3>
+              <p class="text-sm text-white/70 mt-1">Email Login</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Login -->
+      <div class="bg-white p-8 md:p-12 flex items-center">
+        <div class="w-full">
+          <p class="text-sm font-black uppercase tracking-[0.22em]" style="color: var(--gold-dark);">
+            Admin Login
+          </p>
+
+          <h2 class="brand-font text-4xl font-black mt-2">
+            Welcome Back
+          </h2>
+
+          <p class="text-[#6b7280] font-semibold mt-3">
+            Login using the email and password you created manually in Firebase Authentication.
+          </p>
+
+          <form id="loginForm" class="mt-8 space-y-4">
+            <div>
+              <label>Email Address</label>
+              <input
+                id="loginEmail"
+                type="email"
+                class="form-control"
+                placeholder="admin@example.com"
+                required
+              />
+            </div>
+
+            <div>
+              <label>Password</label>
+              <input
+                id="loginPassword"
+                type="password"
+                class="form-control"
+                placeholder="Enter password"
+                required
+              />
+            </div>
+
+            <button type="submit" class="btn btn-dark w-full py-4">
+              Login to Admin Panel
+            </button>
+          </form>
+
+          <p id="loginMessage" class="hidden mt-4 text-sm font-black text-center text-red-600"></p>
+
+          <div class="mt-7 rounded-2xl p-4 border" style="background: var(--cream); border-color: var(--border);">
+            <p class="text-sm font-bold text-[#374151] leading-6">
+              Use Firebase Console → Authentication → Users → your manually added admin email/password.
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Admin App -->
+  <section id="adminApp" class="hidden mobile-bottom-space">
+
+    <!-- Header -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-xl border-b" style="border-color: var(--border);">
+      <div class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between gap-4">
+
+        <a href="index.html" class="flex items-center gap-3">
+          <div class="w-14 h-14 rounded-full flex items-center justify-center"
+               style="background: linear-gradient(135deg,#fff1a8,#d4a017,#8a5a00);">
+            <div class="w-11 h-11 rounded-full bg-white flex items-center justify-center">
+              <span class="brand-font text-xl font-black text-[#111827]">NB</span>
+            </div>
+          </div>
+
+          <div>
+            <h1 class="brand-font text-2xl font-black leading-none">
+              Noori Admin
+            </h1>
+            <p id="adminEmailText" class="text-[11px] font-black tracking-[0.15em] uppercase text-[#6b7280]">
+              Product Management
+            </p>
+          </div>
+        </a>
+
+        <div class="flex items-center gap-2">
+          <a href="index.html" class="btn btn-white px-4 md:px-5 py-3 text-sm">
+            View Site
+          </a>
+
+          <button id="logoutBtn" class="btn btn-dark px-4 md:px-5 py-3 text-sm">
+            Logout
+          </button>
+        </div>
+
+      </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 py-8">
+
+      <!-- Dashboard Header -->
+      <section class="mb-8">
+        <div class="grid lg:grid-cols-12 gap-5 items-center">
+          <div class="lg:col-span-7">
+            <p class="text-xs font-black uppercase tracking-[0.24em]" style="color: var(--gold-dark);">
+              Dashboard
+            </p>
+            <h2 class="brand-font text-4xl md:text-5xl font-black mt-2">
+              Product Management
+            </h2>
+            <p class="text-[#6b7280] font-semibold mt-3 leading-7">
+              Add, edit, delete, feature, trend and prioritize Noori Bangles product cards.
+            </p>
+          </div>
+
+          <div class="lg:col-span-5 card rounded-[2rem] p-5">
+            <div class="flex items-center justify-between gap-4">
+              <div>
+                <p class="text-sm font-black text-[#6b7280]">Quick Actions</p>
+                <h3 class="brand-font text-3xl font-black mt-1">Admin Tools</h3>
+              </div>
+
+              <button id="scrollToFormBtn" class="btn btn-gold px-5 py-3 text-sm">
+                Add Product
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Stats -->
+      <section class="grid grid-cols-2 lg:grid-cols-6 gap-4 mb-8">
+
+        <div class="card rounded-[2rem] p-5">
+          <p class="text-sm font-black text-[#6b7280]">Total</p>
+          <h2 id="totalCount" class="brand-font text-4xl font-black mt-2">0</h2>
+        </div>
+
+        <div class="card rounded-[2rem] p-5">
+          <p class="text-sm font-black text-[#6b7280]">Featured</p>
+          <h2 id="featuredCount" class="brand-font text-4xl font-black mt-2">0</h2>
+        </div>
+
+        <div class="card rounded-[2rem] p-5">
+          <p class="text-sm font-black text-[#6b7280]">Trending</p>
+          <h2 id="trendingCount" class="brand-font text-4xl font-black mt-2">0</h2>
+        </div>
+
+        <div class="card rounded-[2rem] p-5">
+          <p class="text-sm font-black text-[#6b7280]">Available</p>
+          <h2 id="availableCount" class="brand-font text-4xl font-black mt-2">0</h2>
+        </div>
+
+        <div class="card rounded-[2rem] p-5">
+          <p class="text-sm font-black text-[#6b7280]">Categories</p>
+          <h2 id="categoryCount" class="brand-font text-4xl font-black mt-2">0</h2>
+        </div>
+
+        <div class="card rounded-[2rem] p-5">
+          <p class="text-sm font-black text-[#6b7280]">Value</p>
+          <h2 id="inventoryValue" class="brand-font text-3xl font-black mt-3">₹0</h2>
+        </div>
+
+      </section>
+
+      <section class="grid lg:grid-cols-12 gap-6">
+
+        <!-- Product Form -->
+        <section id="productFormSection" class="lg:col-span-5">
+          <div class="card rounded-[2rem] p-5 md:p-7 sticky top-24 mobile-sticky-reset">
+
+            <div class="flex items-center justify-between gap-4 mb-6">
+              <div>
+                <p class="text-xs font-black uppercase tracking-[0.2em]" style="color: var(--gold-dark);">
+                  Product Form
+                </p>
+                <h2 id="formTitle" class="brand-font text-3xl font-black mt-1">
+                  Add Product
+                </h2>
+              </div>
+
+              <button id="resetFormBtn" class="btn btn-white px-4 py-3 text-sm">
+                Reset
+              </button>
+            </div>
+
+            <form id="productForm" class="grid grid-cols-2 gap-4 mobile-grid">
+
+              <input type="hidden" id="productId" />
+
+              <div class="col-span-2">
+                <label>Product Title *</label>
+                <input id="title" class="form-control" type="text" placeholder="Premium Bridal Bangles Set" required />
+              </div>
+
+              <div>
+                <label>Category *</label>
+                <input id="category" class="form-control" type="text" placeholder="Bangles" required />
+              </div>
+
+              <div>
+                <label>Type *</label>
+                <input id="type" class="form-control" type="text" placeholder="Bridal / Daily Wear" required />
+              </div>
+
+              <div>
+                <label>Price *</label>
+                <input id="price" class="form-control" type="number" placeholder="899" required />
+              </div>
+
+              <div>
+                <label>Old Price</label>
+                <input id="oldPrice" class="form-control" type="number" placeholder="1299" />
+              </div>
+
+              <div class="col-span-2">
+                <label>Image URL *</label>
+                <input id="imageUrl" class="form-control" type="url" placeholder="https://image-url.com/product.jpg" required />
+              </div>
+
+              <div class="col-span-2">
+                <img
+                  id="imagePreview"
+                  class="image-preview hidden"
+                  alt="Product preview"
+                />
+              </div>
+
+              <div>
+                <label>Material</label>
+                <input id="material" class="form-control" type="text" placeholder="Glass / Metal" />
+              </div>
+
+              <div>
+                <label>Color</label>
+                <input id="color" class="form-control" type="text" placeholder="Gold Pink" />
+              </div>
+
+              <div>
+                <label>Occasion</label>
+                <input id="occasion" class="form-control" type="text" placeholder="Wedding / Daily / Gift" />
+              </div>
+
+              <div>
+                <label>Stock Status</label>
+                <select id="stockStatus" class="form-control">
+                  <option value="Available">Available</option>
+                  <option value="Limited Stock">Limited Stock</option>
+                  <option value="Out of Stock">Out of Stock</option>
+                </select>
+              </div>
+
+              <div>
+                <label>Priority</label>
+                <input id="priority" class="form-control" type="number" placeholder="1" />
+              </div>
+
+              <div>
+                <label>Tags</label>
+                <input id="tags" class="form-control" type="text" placeholder="bridal,bangles,wedding" />
+              </div>
+
+              <div class="col-span-2">
+                <label>Description</label>
+                <textarea id="description" class="form-control min-h-[110px]" placeholder="Write product description..."></textarea>
+              </div>
+
+              <div class="col-span-2 grid grid-cols-2 gap-3">
+                <label class="flex items-center gap-3 rounded-2xl px-4 py-4 border mb-0" style="background: var(--cream); border-color: var(--border);">
+                  <input id="isFeatured" type="checkbox" class="w-5 h-5">
+                  <span class="font-black text-[#111827]">Featured</span>
+                </label>
+
+                <label class="flex items-center gap-3 rounded-2xl px-4 py-4 border mb-0" style="background: var(--cream); border-color: var(--border);">
+                  <input id="isTrending" type="checkbox" class="w-5 h-5">
+                  <span class="font-black text-[#111827]">Trending</span>
+                </label>
+              </div>
+
+              <div class="col-span-2">
+                <button id="saveBtn" type="submit" class="btn btn-dark w-full py-4">
+                  Save Product
+                </button>
+              </div>
+
+            </form>
+
+            <p id="formMessage" class="hidden mt-4 text-sm font-black text-center"></p>
+
+          </div>
+        </section>
+
+        <!-- Product List -->
+        <section class="lg:col-span-7">
+
+          <!-- Advanced Filters -->
+          <div class="card rounded-[2rem] p-5 mb-6">
+            <div class="flex items-center justify-between gap-4 mb-5">
+              <div>
+                <p class="text-xs font-black uppercase tracking-[0.2em]" style="color: var(--gold-dark);">
+                  Advanced Filters
+                </p>
+                <h2 class="brand-font text-3xl font-black mt-1">
+                  Filter Products
+                </h2>
+              </div>
+
+              <button id="clearAdminFiltersBtn" class="btn btn-white px-4 py-3 text-sm">
+                Clear
+              </button>
+            </div>
+
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mobile-grid">
+
+              <input
+                id="adminSearchInput"
+                class="form-control col-span-2"
+                type="text"
+                placeholder="Search title, color, material, tags..."
+              />
+
+              <select id="adminCategoryFilter" class="form-control">
+                <option value="all">All Categories</option>
+              </select>
+
+              <select id="adminTypeFilter" class="form-control">
+                <option value="all">All Types</option>
+              </select>
+
+              <select id="adminOccasionFilter" class="form-control">
+                <option value="all">All Occasions</option>
+              </select>
+
+              <select id="adminStockFilter" class="form-control">
+                <option value="all">All Stock</option>
+                <option value="Available">Available</option>
+                <option value="Limited Stock">Limited Stock</option>
+                <option value="Out of Stock">Out of Stock</option>
+              </select>
+
+              <select id="adminFeaturedFilter" class="form-control">
+                <option value="all">Featured + Normal</option>
+                <option value="featured">Featured Only</option>
+                <option value="not-featured">Not Featured</option>
+              </select>
+
+              <select id="adminTrendingFilter" class="form-control">
+                <option value="all">Trending + Normal</option>
+                <option value="trending">Trending Only</option>
+                <option value="not-trending">Not Trending</option>
+              </select>
+
+              <input id="minPriceFilter" class="form-control" type="number" placeholder="Min Price" />
+              <input id="maxPriceFilter" class="form-control" type="number" placeholder="Max Price" />
+
+              <select id="adminSortFilter" class="form-control col-span-2">
+                <option value="priority">Priority First</option>
+                <option value="newest">Newest First</option>
+                <option value="price-low">Price Low to High</option>
+                <option value="price-high">Price High to Low</option>
+                <option value="title">Title A to Z</option>
+              </select>
+
+            </div>
+          </div>
+
+          <!-- Product List Header -->
+          <div class="flex items-center justify-between gap-4 mb-5">
+            <div>
+              <p class="text-xs font-black uppercase tracking-[0.2em]" style="color: var(--gold-dark);">
+                Products
+              </p>
+              <h2 class="brand-font text-3xl font-black">
+                Manage Cards
+              </h2>
+              <p id="resultCountText" class="text-sm font-bold text-[#6b7280] mt-1">
+                Loading products...
+              </p>
+            </div>
+
+            <button id="refreshBtn" class="btn btn-gold px-5 py-3 text-sm">
+              Refresh
+            </button>
+          </div>
+
+          <div id="adminProductGrid" class="grid md:grid-cols-2 gap-5"></div>
+
+          <div id="emptyAdminState" class="hidden card rounded-[2rem] p-10 text-center">
+            <h3 class="brand-font text-3xl font-black">No products found</h3>
+            <p class="text-[#6b7280] font-semibold mt-2">
+              Add your first product or clear filters.
+            </p>
+          </div>
+
+        </section>
+
+      </section>
+
+    </main>
+
+    <!-- Mobile Bottom Bar -->
+    <div class="fixed bottom-4 left-4 right-4 z-50 md:hidden grid grid-cols-2 gap-3">
+      <button id="mobileAddBtn" class="btn btn-gold py-4 shadow-xl">
+        Add Product
+      </button>
+
+      <button id="mobileRefreshBtn" class="btn btn-dark py-4 shadow-xl">
+        Refresh
+      </button>
+    </div>
+
+  </section>
+
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-app.js";
+
+    import {
+      getAuth,
+      signInWithEmailAndPassword,
+      onAuthStateChanged,
+      signOut
+    } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-auth.js";
+
+    import {
+      getFirestore,
+      collection,
+      addDoc,
+      getDocs,
+      updateDoc,
+      deleteDoc,
+      doc
+    } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore.js";
+
+    const firebaseConfig = {
+      apiKey: "AIzaSyAKbAyr9BvsB5khIYmJbQ48DNy8yOjojGw",
+      authDomain: "nooribangles-a1d0d.firebaseapp.com",
+      projectId: "nooribangles-a1d0d",
+      storageBucket: "nooribangles-a1d0d.firebasestorage.app",
+      messagingSenderId: "764783392895",
+      appId: "1:764783392895:web:50651b07a128ecc7bae74a"
+    };
+
+    const app = initializeApp(firebaseConfig);
+    const auth = getAuth(app);
+    const db = getFirestore(app);
+
+    let products = [];
+    let filteredProducts = [];
+
+    const loginPage = document.getElementById("loginPage");
+    const adminApp = document.getElementById("adminApp");
+    const loginForm = document.getElementById("loginForm");
+    const loginEmail = document.getElementById("loginEmail");
+    const loginPassword = document.getElementById("loginPassword");
+    const loginMessage = document.getElementById("loginMessage");
+    const logoutBtn = document.getElementById("logoutBtn");
+    const adminEmailText = document.getElementById("adminEmailText");
+
+    const productForm = document.getElementById("productForm");
+    const formTitle = document.getElementById("formTitle");
+    const formMessage = document.getElementById("formMessage");
+    const resetFormBtn = document.getElementById("resetFormBtn");
+    const saveBtn = document.getElementById("saveBtn");
+    const imagePreview = document.getElementById("imagePreview");
+
+    const adminProductGrid = document.getElementById("adminProductGrid");
+    const emptyAdminState = document.getElementById("emptyAdminState");
+    const refreshBtn = document.getElementById("refreshBtn");
+    const mobileRefreshBtn = document.getElementById("mobileRefreshBtn");
+    const scrollToFormBtn = document.getElementById("scrollToFormBtn");
+    const mobileAddBtn = document.getElementById("mobileAddBtn");
+
+    const resultCountText = document.getElementById("resultCountText");
+
+    const filters = {
+      search: document.getElementById("adminSearchInput"),
+      category: document.getElementById("adminCategoryFilter"),
+      type: document.getElementById("adminTypeFilter"),
+      occasion: document.getElementById("adminOccasionFilter"),
+      stock: document.getElementById("adminStockFilter"),
+      featured: document.getElementById("adminFeaturedFilter"),
+      trending: document.getElementById("adminTrendingFilter"),
+      minPrice: document.getElementById("minPriceFilter"),
+      maxPrice: document.getElementById("maxPriceFilter"),
+      sort: document.getElementById("adminSortFilter")
+    };
+
+    const clearAdminFiltersBtn = document.getElementById("clearAdminFiltersBtn");
+
+    const fields = {
+      productId: document.getElementById("productId"),
+      title: document.getElementById("title"),
+      category: document.getElementById("category"),
+      type: document.getElementById("type"),
+      price: document.getElementById("price"),
+      oldPrice: document.getElementById("oldPrice"),
+      imageUrl: document.getElementById("imageUrl"),
+      material: document.getElementById("material"),
+      color: document.getElementById("color"),
+      occasion: document.getElementById("occasion"),
+      stockStatus: document.getElementById("stockStatus"),
+      priority: document.getElementById("priority"),
+      tags: document.getElementById("tags"),
+      description: document.getElementById("description"),
+      isFeatured: document.getElementById("isFeatured"),
+      isTrending: document.getElementById("isTrending")
+    };
+
+    const stats = {
+      total: document.getElementById("totalCount"),
+      featured: document.getElementById("featuredCount"),
+      trending: document.getElementById("trendingCount"),
+      available: document.getElementById("availableCount"),
+      categories: document.getElementById("categoryCount"),
+      value: document.getElementById("inventoryValue")
+    };
+
+    function showFormMessage(message, type = "success") {
+      formMessage.textContent = message;
+      formMessage.classList.remove("hidden");
+      formMessage.style.color = type === "success" ? "#16a34a" : "#dc2626";
+
+      setTimeout(() => {
+        formMessage.classList.add("hidden");
+      }, 2500);
+    }
+
+    function showLoginMessage(message) {
+      loginMessage.textContent = message;
+      loginMessage.classList.remove("hidden");
+    }
+
+    function formatPrice(value) {
+      return `₹${Number(value || 0).toLocaleString("en-IN")}`;
+    }
+
+    loginForm.addEventListener("submit", async (event) => {
+      event.preventDefault();
+
+      loginMessage.classList.add("hidden");
+
+      try {
+        await signInWithEmailAndPassword(
+          auth,
+          loginEmail.value.trim(),
+          loginPassword.value.trim()
+        );
+      } catch (error) {
+        console.error(error);
+
+        if (error.code === "auth/invalid-credential") {
+          showLoginMessage("Invalid email or password.");
+        } else if (error.code === "auth/user-not-found") {
+          showLoginMessage("No admin user found with this email.");
+        } else if (error.code === "auth/wrong-password") {
+          showLoginMessage("Wrong password.");
+        } else {
+          showLoginMessage("Login failed. Check Firebase Authentication settings.");
+        }
+      }
+    });
+
+    logoutBtn.addEventListener("click", async () => {
+      await signOut(auth);
+    });
+
+    onAuthStateChanged(auth, async (user) => {
+      if (user) {
+        loginPage.classList.add("hidden");
+        adminApp.classList.remove("hidden");
+        adminEmailText.textContent = user.email || "Admin User";
+        await loadProducts();
+      } else {
+        loginPage.classList.remove("hidden");
+        adminApp.classList.add("hidden");
+      }
+    });
+
+    fields.imageUrl.addEventListener("input", () => {
+      const url = fields.imageUrl.value.trim();
+
+      if (url) {
+        imagePreview.src = url;
+        imagePreview.classList.remove("hidden");
+      } else {
+        imagePreview.classList.add("hidden");
+      }
+    });
+
+    function getProductFromForm() {
+      const tagsArray = fields.tags.value
+        .split(",")
+        .map(tag => tag.trim())
+        .filter(Boolean);
+
+      return {
+        title: fields.title.value.trim(),
+        category: fields.category.value.trim(),
+        type: fields.type.value.trim(),
+        price: Number(fields.price.value) || 0,
+        oldPrice: Number(fields.oldPrice.value) || 0,
+        imageUrl: fields.imageUrl.value.trim(),
+        material: fields.material.value.trim(),
+        color: fields.color.value.trim(),
+        occasion: fields.occasion.value.trim(),
+        stockStatus: fields.stockStatus.value,
+        priority: Number(fields.priority.value) || 999,
+        tags: tagsArray,
+        description: fields.description.value.trim(),
+        isFeatured: fields.isFeatured.checked,
+        isTrending: fields.isTrending.checked,
+        updatedAt: Date.now()
+      };
+    }
+
+    function resetForm() {
+      productForm.reset();
+      fields.productId.value = "";
+      formTitle.textContent = "Add Product";
+      saveBtn.textContent = "Save Product";
+      imagePreview.classList.add("hidden");
+    }
+
+    resetFormBtn.addEventListener("click", resetForm);
+
+    productForm.addEventListener("submit", async (event) => {
+      event.preventDefault();
+
+      const productData = getProductFromForm();
+
+      if (!productData.title || !productData.category || !productData.type || !productData.price || !productData.imageUrl) {
+        showFormMessage("Please fill all required fields.", "error");
+        return;
+      }
+
+      try {
+        const editingId = fields.productId.value;
+
+        if (editingId) {
+          await updateDoc(doc(db, "products", editingId), productData);
+          showFormMessage("Product updated successfully.");
+        } else {
+          await addDoc(collection(db, "products"), {
+            ...productData,
+            createdAt: Date.now()
+          });
+
+          showFormMessage("Product added successfully.");
+        }
+
+        resetForm();
+        await loadProducts();
+
+      } catch (error) {
+        console.error(error);
+        showFormMessage("Error saving product. Check Firestore rules.", "error");
+      }
+    });
+
+    async function loadProducts() {
+      try {
+        const snapshot = await getDocs(collection(db, "products"));
+
+        products = snapshot.docs.map(document => ({
+          id: document.id,
+          ...document.data()
+        }));
+
+        products.sort((a, b) => {
+          const priorityA = typeof a.priority === "number" ? a.priority : 999;
+          const priorityB = typeof b.priority === "number" ? b.priority : 999;
+          return priorityA - priorityB;
+        });
+
+        updateStats();
+        setupDynamicFilterOptions();
+        applyFilters();
+
+      } catch (error) {
+        console.error(error);
+        alert("Error loading products. Check Firestore rules.");
+      }
+    }
+
+    function updateStats() {
+      stats.total.textContent = products.length;
+      stats.featured.textContent = products.filter(product => product.isFeatured).length;
+      stats.trending.textContent = products.filter(product => product.isTrending).length;
+      stats.available.textContent = products.filter(product => product.stockStatus === "Available").length;
+
+      const categories = new Set(products.map(product => product.category).filter(Boolean));
+      stats.categories.textContent = categories.size;
+
+      const totalValue = products.reduce((sum, product) => sum + Number(product.price || 0), 0);
+      stats.value.textContent = formatPrice(totalValue);
+    }
+
+    function fillSelect(selectElement, values, defaultText) {
+      const currentValue = selectElement.value;
+      const uniqueValues = [...new Set(values.filter(Boolean))].sort();
+
+      selectElement.innerHTML = `<option value="all">${defaultText}</option>`;
+
+      uniqueValues.forEach(value => {
+        const option = document.createElement("option");
+        option.value = value;
+        option.textContent = value;
+        selectElement.appendChild(option);
+      });
+
+      if ([...selectElement.options].some(option => option.value === currentValue)) {
+        selectElement.value = currentValue;
+      }
+    }
+
+    function setupDynamicFilterOptions() {
+      fillSelect(filters.category, products.map(product => product.category), "All Categories");
+      fillSelect(filters.type, products.map(product => product.type), "All Types");
+      fillSelect(filters.occasion, products.map(product => product.occasion), "All Occasions");
+    }
+
+    function applyFilters() {
+      const searchText = filters.search.value.toLowerCase().trim();
+      const category = filters.category.value;
+      const type = filters.type.value;
+      const occasion = filters.occasion.value;
+      const stock = filters.stock.value;
+      const featured = filters.featured.value;
+      const trending = filters.trending.value;
+      const minPrice = Number(filters.minPrice.value) || 0;
+      const maxPrice = Number(filters.maxPrice.value) || Infinity;
+      const sortValue = filters.sort.value;
+
+      filteredProducts = [...products];
+
+      if (searchText) {
+        filteredProducts = filteredProducts.filter(product => {
+          const searchableText = `
+            ${product.title}
+            ${product.category}
+            ${product.type}
+            ${product.price}
+            ${product.oldPrice}
+            ${product.color}
+            ${product.material}
+            ${product.occasion}
+            ${product.stockStatus}
+            ${product.description}
+            ${(product.tags || []).join(" ")}
+          `.toLowerCase();
+
+          return searchableText.includes(searchText);
+        });
+      }
+
+      if (category !== "all") {
+        filteredProducts = filteredProducts.filter(product => product.category === category);
+      }
+
+      if (type !== "all") {
+        filteredProducts = filteredProducts.filter(product => product.type === type);
+      }
+
+      if (occasion !== "all") {
+        filteredProducts = filteredProducts.filter(product => product.occasion === occasion);
+      }
+
+      if (stock !== "all") {
+        filteredProducts = filteredProducts.filter(product => product.stockStatus === stock);
+      }
+
+      if (featured === "featured") {
+        filteredProducts = filteredProducts.filter(product => product.isFeatured);
+      }
+
+      if (featured === "not-featured") {
+        filteredProducts = filteredProducts.filter(product => !product.isFeatured);
+      }
+
+      if (trending === "trending") {
+        filteredProducts = filteredProducts.filter(product => product.isTrending);
+      }
+
+      if (trending === "not-trending") {
+        filteredProducts = filteredProducts.filter(product => !product.isTrending);
+      }
+
+      filteredProducts = filteredProducts.filter(product => {
+        const price = Number(product.price || 0);
+        return price >= minPrice && price <= maxPrice;
+      });
+
+      if (sortValue === "priority") {
+        filteredProducts.sort((a, b) => {
+          const priorityA = typeof a.priority === "number" ? a.priority : 999;
+          const priorityB = typeof b.priority === "number" ? b.priority : 999;
+          return priorityA - priorityB;
+        });
+      }
+
+      if (sortValue === "newest") {
+        filteredProducts.sort((a, b) => Number(b.createdAt || 0) - Number(a.createdAt || 0));
+      }
+
+      if (sortValue === "price-low") {
+        filteredProducts.sort((a, b) => Number(a.price || 0) - Number(b.price || 0));
+      }
+
+      if (sortValue === "price-high") {
+        filteredProducts.sort((a, b) => Number(b.price || 0) - Number(a.price || 0));
+      }
+
+      if (sortValue === "title") {
+        filteredProducts.sort((a, b) => String(a.title || "").localeCompare(String(b.title || "")));
+      }
+
+      renderProducts();
+    }
+
+    function renderProducts() {
+      adminProductGrid.innerHTML = "";
+
+      resultCountText.textContent = `${filteredProducts.length} product${filteredProducts.length !== 1 ? "s" : ""} found`;
+
+      if (filteredProducts.length === 0) {
+        emptyAdminState.classList.remove("hidden");
+        return;
+      }
+
+      emptyAdminState.classList.add("hidden");
+
+      filteredProducts.forEach(product => {
+        const card = document.createElement("div");
+        card.className = "card product-card rounded-[2rem] overflow-hidden";
+
+        const stockBadgeClass =
+          product.stockStatus === "Available"
+            ? "badge-green"
+            : product.stockStatus === "Out of Stock"
+              ? "badge-red"
+              : "badge-blue";
+
+        card.innerHTML = `
+          <div class="relative">
+            <img
+              src="${product.imageUrl}"
+              alt="${product.title}"
+              class="w-full h-52 object-cover"
+            />
+
+            <div class="absolute top-3 left-3 flex flex-wrap gap-2">
+              ${product.isFeatured ? `<span class="badge">Featured</span>` : ""}
+              ${product.isTrending ? `<span class="badge badge-dark">Trending</span>` : ""}
+              <span class="badge">Priority: ${product.priority ?? 999}</span>
+            </div>
+          </div>
+
+          <div class="p-5">
+            <div class="flex items-start justify-between gap-3">
+              <div>
+                <p class="text-xs font-black uppercase tracking-wide" style="color: var(--gold-dark);">
+                  ${product.category || "Product"} • ${product.type || "Type"}
+                </p>
+
+                <h3 class="brand-font text-2xl font-black mt-2 line-clamp-2">
+                  ${product.title || "Untitled Product"}
+                </h3>
+              </div>
+
+              <div class="text-right shrink-0">
+                <p class="text-2xl font-black">${formatPrice(product.price)}</p>
+                ${product.oldPrice ? `<p class="text-sm line-through text-[#6b7280]">${formatPrice(product.oldPrice)}</p>` : ""}
+              </div>
+            </div>
+
+            <div class="mt-4 flex flex-wrap gap-2">
+              <span class="badge ${stockBadgeClass}">${product.stockStatus || "Stock"}</span>
+              <span class="badge">${product.occasion || "Occasion"}</span>
+              <span class="badge">${product.color || "Color"}</span>
+            </div>
+
+            <div class="mt-4 grid grid-cols-2 gap-2 text-xs font-bold text-[#374151]">
+              <p>Material: ${product.material || "-"}</p>
+              <p>Tags: ${(product.tags || []).slice(0, 2).join(", ") || "-"}</p>
+            </div>
+
+            <div class="mt-5 grid grid-cols-2 gap-2">
+              <button data-id="${product.id}" class="editBtn btn btn-blue py-3 text-sm">
+                Edit
+              </button>
+
+              <button data-id="${product.id}" class="firstBtn btn btn-gold py-3 text-sm">
+                Make First
+              </button>
+
+              <button data-id="${product.id}" class="toggleFeaturedBtn btn btn-white py-3 text-sm">
+                ${product.isFeatured ? "Unfeature" : "Feature"}
+              </button>
+
+              <button data-id="${product.id}" class="toggleTrendingBtn btn btn-orange py-3 text-sm">
+                ${product.isTrending ? "Untrend" : "Trend"}
+              </button>
+
+              <button data-id="${product.id}" class="stockBtn btn btn-green py-3 text-sm">
+                Available
+              </button>
+
+              <button data-id="${product.id}" class="deleteBtn btn btn-red py-3 text-sm">
+                Delete
+              </button>
+            </div>
+          </div>
+        `;
+
+        adminProductGrid.appendChild(card);
+      });
+
+      document.querySelectorAll(".editBtn").forEach(button => {
+        button.addEventListener("click", () => {
+          const product = products.find(item => item.id === button.dataset.id);
+          fillFormForEdit(product);
+        });
+      });
+
+      document.querySelectorAll(".deleteBtn").forEach(button => {
+        button.addEventListener("click", () => deleteProduct(button.dataset.id));
+      });
+
+      document.querySelectorAll(".firstBtn").forEach(button => {
+        button.addEventListener("click", () => makeProductFirst(button.dataset.id));
+      });
+
+      document.querySelectorAll(".toggleFeaturedBtn").forEach(button => {
+        button.addEventListener("click", () => toggleBooleanField(button.dataset.id, "isFeatured"));
+      });
+
+      document.querySelectorAll(".toggleTrendingBtn").forEach(button => {
+        button.addEventListener("click", () => toggleBooleanField(button.dataset.id, "isTrending"));
+      });
+
+      document.querySelectorAll(".stockBtn").forEach(button => {
+        button.addEventListener("click", () => updateStock(button.dataset.id, "Available"));
+      });
+    }
+
+    function fillFormForEdit(product) {
+      if (!product) return;
+
+      fields.productId.value = product.id;
+      fields.title.value = product.title || "";
+      fields.category.value = product.category || "";
+      fields.type.value = product.type || "";
+      fields.price.value = product.price || "";
+      fields.oldPrice.value = product.oldPrice || "";
+      fields.imageUrl.value = product.imageUrl || "";
+      fields.material.value = product.material || "";
+      fields.color.value = product.color || "";
+      fields.occasion.value = product.occasion || "";
+      fields.stockStatus.value = product.stockStatus || "Available";
+      fields.priority.value = product.priority ?? 999;
+      fields.tags.value = (product.tags || []).join(",");
+      fields.description.value = product.description || "";
+      fields.isFeatured.checked = Boolean(product.isFeatured);
+      fields.isTrending.checked = Boolean(product.isTrending);
+
+      if (product.imageUrl) {
+        imagePreview.src = product.imageUrl;
+        imagePreview.classList.remove("hidden");
+      }
+
+      formTitle.textContent = "Edit Product";
+      saveBtn.textContent = "Update Product";
+
+      document.getElementById("productFormSection").scrollIntoView({
+        behavior: "smooth",
+        block: "start"
+      });
+    }
+
+    async function deleteProduct(productId) {
+      const confirmDelete = confirm("Are you sure you want to delete this product?");
+      if (!confirmDelete) return;
+
+      try {
+        await deleteDoc(doc(db, "products", productId));
+        await loadProducts();
+      } catch (error) {
+        console.error(error);
+        alert("Error deleting product.");
+      }
+    }
+
+    async function makeProductFirst(productId) {
+      try {
+        const updateTasks = products.map((product, index) => {
+          const productRef = doc(db, "products", product.id);
+
+          if (product.id === productId) {
+            return updateDoc(productRef, {
+              priority: 0,
+              isFeatured: true,
+              updatedAt: Date.now()
+            });
+          }
+
+          return updateDoc(productRef, {
+            priority: index + 1,
+            updatedAt: Date.now()
+          });
+        });
+
+        await Promise.all(updateTasks);
+        await loadProducts();
+
+      } catch (error) {
+        console.error(error);
+        alert("Error making product first.");
+      }
+    }
+
+    async function toggleBooleanField(productId, fieldName) {
+      try {
+        const product = products.find(item => item.id === productId);
+        if (!product) return;
+
+        await updateDoc(doc(db, "products", productId), {
+          [fieldName]: !product[fieldName],
+          updatedAt: Date.now()
+        });
+
+        await loadProducts();
+
+      } catch (error) {
+        console.error(error);
+        alert("Error updating product.");
+      }
+    }
+
+    async function updateStock(productId, stockStatus) {
+      try {
+        await updateDoc(doc(db, "products", productId), {
+          stockStatus,
+          updatedAt: Date.now()
+        });
+
+        await loadProducts();
+
+      } catch (error) {
+        console.error(error);
+        alert("Error updating stock.");
+      }
+    }
+
+    Object.values(filters).forEach(input => {
+      input.addEventListener("input", applyFilters);
+      input.addEventListener("change", applyFilters);
+    });
+
+    clearAdminFiltersBtn.addEventListener("click", () => {
+      filters.search.value = "";
+      filters.category.value = "all";
+      filters.type.value = "all";
+      filters.occasion.value = "all";
+      filters.stock.value = "all";
+      filters.featured.value = "all";
+      filters.trending.value = "all";
+      filters.minPrice.value = "";
+      filters.maxPrice.value = "";
+      filters.sort.value = "priority";
+      applyFilters();
+    });
+
+    refreshBtn.addEventListener("click", loadProducts);
+    mobileRefreshBtn.addEventListener("click", loadProducts);
+
+    scrollToFormBtn.addEventListener("click", () => {
+      document.getElementById("productFormSection").scrollIntoView({
+        behavior: "smooth",
+        block: "start"
+      });
+    });
+
+    mobileAddBtn.addEventListener("click", () => {
+      document.getElementById("productFormSection").scrollIntoView({
+        behavior: "smooth",
+        block: "start"
+      });
+    });
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,1571 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Noori Bangles | Premium Ladies Emporium</title>
+
+  <meta
+    name="description"
+    content="Noori Bangles is a premium ladies emporium for bangles, jewellery, cosmetics, nail polish, lipsticks, hair accessories and ladies fashion products."
+  />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Inter:wght@400;500;600;700;800;900&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    :root {
+      --bg-main: #fffaf0;
+      --bg-white: #ffffff;
+      --bg-soft: #fff4d6;
+      --bg-cream: #fff8e8;
+
+      --text-main: #111827;
+      --text-body: #374151;
+      --text-muted: #6b7280;
+      --text-white: #ffffff;
+
+      --gold: #d4a017;
+      --gold-light: #f7d77a;
+      --gold-soft: #fff0b8;
+      --gold-dark: #8a5a00;
+
+      --dark: #111827;
+      --dark-soft: #1f2937;
+
+      --border: #ead9aa;
+
+      --green: #16a34a;
+      --green-dark: #15803d;
+    }
+
+    * {
+      box-sizing: border-box;
+      font-family: "Inter", sans-serif;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg-main);
+      color: var(--text-main);
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+      color: var(--text-main);
+    }
+
+    p,
+    span,
+    a,
+    button,
+    input,
+    select,
+    option {
+      color: inherit;
+    }
+
+    .brand-font {
+      font-family: "Playfair Display", serif;
+    }
+
+    .page-bg {
+      background:
+        radial-gradient(circle at 8% 8%, rgba(247, 215, 122, 0.35), transparent 30%),
+        radial-gradient(circle at 92% 15%, rgba(212, 160, 23, 0.18), transparent 28%),
+        linear-gradient(135deg, #ffffff 0%, #fffaf0 55%, #fff8e8 100%);
+    }
+
+    .section-white {
+      background: var(--bg-white);
+      color: var(--text-main);
+    }
+
+    .section-cream {
+      background: var(--bg-main);
+      color: var(--text-main);
+    }
+
+    .section-dark {
+      background: var(--dark);
+      color: var(--text-white);
+    }
+
+    .section-dark h1,
+    .section-dark h2,
+    .section-dark h3,
+    .section-dark h4,
+    .section-dark p,
+    .section-dark a,
+    .section-dark span {
+      color: var(--text-white);
+    }
+
+    .section-label {
+      color: var(--gold-dark);
+      font-weight: 900;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      font-size: 0.78rem;
+    }
+
+    .section-title {
+      color: var(--text-main);
+      font-weight: 900;
+      line-height: 1.05;
+    }
+
+    .section-text {
+      color: var(--text-body);
+      line-height: 1.8;
+    }
+
+    .muted-text {
+      color: var(--text-muted);
+    }
+
+    .dark-muted {
+      color: rgba(255, 255, 255, 0.78) !important;
+    }
+
+    .logo-ring {
+      background: linear-gradient(135deg, #fff1a8, #d4a017, #8a5a00);
+      box-shadow: 0 18px 45px rgba(212, 160, 23, 0.25);
+    }
+
+    .logo-inner {
+      background: #ffffff;
+      color: var(--text-main);
+    }
+
+    .logo-dot {
+      background: var(--gold);
+      border: 4px solid #ffffff;
+    }
+
+    .nav-link {
+      color: var(--text-main);
+      font-weight: 800;
+      position: relative;
+      transition: color 0.25s ease;
+    }
+
+    .nav-link:hover {
+      color: var(--gold-dark);
+    }
+
+    .nav-link::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -8px;
+      width: 0;
+      height: 2px;
+      background: var(--gold);
+      transition: width 0.3s ease;
+    }
+
+    .nav-link:hover::after {
+      width: 100%;
+    }
+
+    .card {
+      background: var(--bg-white);
+      border: 1px solid var(--border);
+      box-shadow: 0 18px 45px rgba(17, 24, 39, 0.08);
+      transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 30px 75px rgba(138, 90, 0, 0.16);
+      border-color: rgba(212, 160, 23, 0.65);
+    }
+
+    .image-hover {
+      overflow: hidden;
+    }
+
+    .image-hover img {
+      transition: transform 0.65s ease;
+    }
+
+    .image-hover:hover img {
+      transform: scale(1.08);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 999px;
+      font-weight: 900;
+      transition: transform 0.25s ease, background 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-dark {
+      background: var(--dark);
+      color: var(--text-white) !important;
+      border: 1px solid var(--dark);
+    }
+
+    .btn-dark:hover {
+      background: #000000;
+      color: var(--text-white) !important;
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, #fff1a8, #f7d77a, #d4a017);
+      color: var(--text-main) !important;
+      border: 1px solid #d4a017;
+      box-shadow: 0 18px 45px rgba(212, 160, 23, 0.22);
+    }
+
+    .btn-white {
+      background: var(--bg-white);
+      color: var(--text-main) !important;
+      border: 1px solid var(--border);
+    }
+
+    .btn-green {
+      background: var(--green);
+      color: var(--text-white) !important;
+      border: 1px solid var(--green);
+    }
+
+    .btn-green:hover {
+      background: var(--green-dark);
+      color: var(--text-white) !important;
+    }
+
+    .shine::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      transform: translateX(-130%) skewX(-18deg);
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.45), transparent);
+      transition: 0.8s;
+    }
+
+    .shine:hover::after {
+      transform: translateX(130%) skewX(-18deg);
+    }
+
+    .floating {
+      animation: floating 5s ease-in-out infinite;
+    }
+
+    @keyframes floating {
+      0%, 100% {
+        transform: translateY(0);
+      }
+      50% {
+        transform: translateY(-12px);
+      }
+    }
+
+    .scroll-hide::-webkit-scrollbar {
+      display: none;
+    }
+
+    .scroll-hide {
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+    }
+
+    .line-clamp-2 {
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .form-control {
+      background: #ffffff;
+      color: var(--text-main) !important;
+      border: 1px solid var(--border);
+      outline: none;
+    }
+
+    .form-control::placeholder {
+      color: var(--text-muted);
+    }
+
+    .form-control:focus {
+      border-color: var(--gold);
+      box-shadow: 0 0 0 3px rgba(212, 160, 23, 0.18);
+    }
+
+    .badge-light {
+      background: #ffffff;
+      color: var(--text-main) !important;
+      border: 1px solid var(--border);
+    }
+
+    .badge-dark {
+      background: var(--dark);
+      color: var(--text-white) !important;
+      border: 1px solid var(--dark);
+    }
+
+    .badge-gold {
+      background: var(--gold-soft);
+      color: var(--text-main) !important;
+      border: 1px solid var(--border);
+    }
+
+    .product-title {
+      color: var(--text-main) !important;
+    }
+
+    .product-meta {
+      color: var(--text-muted) !important;
+    }
+
+    .product-category {
+      color: var(--gold-dark) !important;
+    }
+
+    .product-price {
+      color: var(--text-main) !important;
+    }
+
+    .product-old-price {
+      color: var(--text-muted) !important;
+    }
+
+    .footer-link {
+      color: var(--text-body) !important;
+      transition: color 0.25s ease;
+    }
+
+    .footer-link:hover {
+      color: var(--gold-dark) !important;
+    }
+
+    .modal-content-box {
+      background: var(--bg-white);
+      color: var(--text-main);
+    }
+
+    .modal-content-box h3,
+    .modal-content-box p,
+    .modal-content-box span {
+      color: var(--text-main);
+    }
+
+    .modal-content-box .modal-muted {
+      color: var(--text-body);
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Top Bar -->
+  <div class="hidden md:block section-dark">
+    <div class="max-w-7xl mx-auto px-4 py-2 flex items-center justify-between text-xs font-bold tracking-wide">
+      <p>Premium Ladies Emporium</p>
+      <p>Bangles • Jewellery • Cosmetics • Accessories</p>
+      <a href="tel:9951895105">Call: 99518 95105</a>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-xl border-b" style="border-color: var(--border);">
+    <div class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
+
+      <!-- Logo -->
+      <a href="index.html" class="flex items-center gap-3 group">
+        <div class="relative w-14 h-14">
+          <div class="absolute inset-0 rounded-full logo-ring"></div>
+
+          <div class="absolute inset-[4px] rounded-full logo-inner flex items-center justify-center">
+            <svg width="38" height="38" viewBox="0 0 80 80" fill="none">
+              <circle cx="40" cy="40" r="31" stroke="#D4A017" stroke-width="4"/>
+              <path d="M23 54V25H30L50 43V25H57V54H50L30 36V54H23Z" fill="#111827"/>
+              <path d="M28 61C36 66 45 66 53 61" stroke="#D4A017" stroke-width="4" stroke-linecap="round"/>
+            </svg>
+          </div>
+
+          <span class="absolute -right-1 -bottom-1 w-5 h-5 rounded-full logo-dot"></span>
+        </div>
+
+        <div>
+          <h1 class="brand-font text-2xl font-black leading-none tracking-tight" style="color: var(--text-main);">
+            Noori Bangles
+          </h1>
+          <p class="text-[11px] font-black tracking-[0.22em] uppercase" style="color: var(--text-body);">
+            Ladies Emporium
+          </p>
+        </div>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden lg:flex items-center gap-8 text-sm">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="#collections" class="nav-link">Collections</a>
+        <a href="products.html" class="nav-link">Products</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <!-- Desktop Buttons -->
+      <div class="hidden md:flex items-center gap-3">
+        <a href="tel:9951895105" class="btn btn-white px-5 py-3">
+          Call
+        </a>
+
+        <a
+          href="https://wa.me/919951895105?text=Hi%20Noori%20Bangles,%20I%20want%20to%20know%20about%20your%20products."
+          target="_blank"
+          class="btn btn-dark shine px-6 py-3"
+        >
+          WhatsApp
+        </a>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <button
+        id="menuBtn"
+        class="lg:hidden w-11 h-11 rounded-full font-black"
+        style="background: var(--bg-cream); color: var(--text-main); border: 1px solid var(--border);"
+      >
+        ☰
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="hidden lg:hidden bg-white border-t px-4 pb-5" style="border-color: var(--border);">
+      <div class="grid gap-4 pt-4 font-black" style="color: var(--text-main);">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="collections.html" class="nav-link">Collections</a>
+        <a href="products.html" class="nav-link">Products</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+
+        <div class="grid grid-cols-2 gap-3 pt-2">
+          <a href="tel:9951895105" class="btn btn-white py-3">
+            Call
+          </a>
+          <a href="https://wa.me/919951895105" target="_blank" class="btn btn-dark py-3">
+            WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="page-bg overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 py-16 lg:py-24 grid lg:grid-cols-2 gap-14 items-center">
+
+      <!-- Hero Content -->
+      <div>
+        <div class="inline-flex items-center gap-3 bg-white border shadow-sm rounded-full px-4 py-2 mb-6" style="border-color: var(--border);">
+          <span class="w-2.5 h-2.5 rounded-full" style="background: var(--gold);"></span>
+          <span class="text-sm font-black" style="color: var(--text-main);">
+            Premium Ladies Collection Store
+          </span>
+        </div>
+
+        <h2 class="brand-font text-5xl sm:text-6xl lg:text-7xl font-black leading-[1.02]" style="color: var(--text-main);">
+          Elegant Beauty,
+          <span class="block" style="color: var(--text-main);">
+            Golden Style.
+          </span>
+        </h2>
+
+        <p class="mt-6 text-lg leading-8 max-w-xl" style="color: var(--text-body);">
+          Noori Bangles is a premium ladies emporium for bangles, jewellery, cosmetics,
+          lipsticks, nail polish, hair accessories and girls fashion essentials.
+        </p>
+
+        <div class="mt-8 flex flex-wrap gap-4">
+          <a href="#products" class="btn btn-gold shine px-8 py-4">
+            Explore Collection
+          </a>
+
+          <a
+            href="https://wa.me/919951895105?text=Hi%20Noori%20Bangles,%20I%20want%20to%20buy%20a%20product."
+            target="_blank"
+            class="btn btn-white px-8 py-4"
+          >
+            Order on WhatsApp
+          </a>
+        </div>
+
+        <!-- Hero Stats -->
+        <div class="mt-10 grid grid-cols-3 gap-3 max-w-xl">
+          <div class="bg-white border rounded-3xl p-5 shadow-sm" style="border-color: var(--border);">
+            <h3 class="text-3xl brand-font font-black" style="color: var(--text-main);">500+</h3>
+            <p class="text-xs font-black mt-1" style="color: var(--text-muted);">Products</p>
+          </div>
+
+          <div class="bg-white border rounded-3xl p-5 shadow-sm" style="border-color: var(--border);">
+            <h3 class="text-3xl brand-font font-black" style="color: var(--text-main);">30+</h3>
+            <p class="text-xs font-black mt-1" style="color: var(--text-muted);">Categories</p>
+          </div>
+
+          <div class="bg-white border rounded-3xl p-5 shadow-sm" style="border-color: var(--border);">
+            <h3 class="text-3xl brand-font font-black" style="color: var(--text-main);">Easy</h3>
+            <p class="text-xs font-black mt-1" style="color: var(--text-muted);">Ordering</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero Image Design -->
+      <div class="relative">
+        <div class="absolute -top-10 -left-10 w-64 h-64 rounded-full blur-3xl" style="background: rgba(247, 215, 122, 0.35);"></div>
+        <div class="absolute -bottom-10 -right-10 w-64 h-64 rounded-full blur-3xl" style="background: rgba(212, 160, 23, 0.18);"></div>
+
+        <div class="relative grid grid-cols-12 gap-4">
+          <div class="col-span-7 space-y-4">
+            <div class="floating image-hover overflow-hidden rounded-[2rem] border-[10px] border-white shadow-xl">
+              <img
+                src="https://images.unsplash.com/photo-1601121141461-9d6647bca1ed?auto=format&fit=crop&w=900&q=80"
+                alt="Premium bangles"
+                class="w-full h-[360px] object-cover"
+              />
+            </div>
+
+            <div class="bg-white border rounded-[2rem] p-6 shadow-sm" style="border-color: var(--border);">
+              <p class="text-xs font-black tracking-[0.2em] uppercase" style="color: var(--text-body);">
+                Signature Collection
+              </p>
+              <h3 class="brand-font text-2xl font-black mt-1" style="color: var(--text-main);">
+                Bridal Bangles
+              </h3>
+            </div>
+          </div>
+
+          <div class="col-span-5 space-y-4 pt-12">
+            <div class="section-dark rounded-[2rem] p-6 shadow-xl">
+              <p class="text-xs font-black tracking-[0.2em] uppercase dark-muted">
+                Premium
+              </p>
+              <h3 class="brand-font text-2xl font-black mt-2">
+                Beauty & Jewellery
+              </h3>
+              <p class="text-sm dark-muted mt-2">
+                Curated for daily wear, parties and gifting.
+              </p>
+            </div>
+
+            <div class="floating image-hover overflow-hidden rounded-[2rem] border-[10px] border-white shadow-xl" style="animation-delay: 0.7s;">
+              <img
+                src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=900&q=80"
+                alt="Cosmetics"
+                class="w-full h-[300px] object-cover"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Brand Strip -->
+  <section class="section-dark py-5 overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 flex gap-8 overflow-x-auto scroll-hide whitespace-nowrap text-sm font-black tracking-wide">
+      <span>Noori Bangles</span>
+      <span>Bangles</span>
+      <span>Jewellery</span>
+      <span>Cosmetics</span>
+      <span>Lipsticks</span>
+      <span>Nail Polish</span>
+      <span>Hair Accessories</span>
+      <span>Girls Collection</span>
+    </div>
+  </section>
+
+  <!-- Collections -->
+  <section id="collections" class="section-white py-20">
+    <div class="max-w-7xl mx-auto px-4">
+
+      <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-5 mb-10">
+        <div>
+          <p class="section-label">Shop by Category</p>
+          <h2 class="brand-font text-4xl md:text-5xl section-title mt-2">
+            Premium Collections
+          </h2>
+        </div>
+
+        <a href="services.html" class="font-black" style="color: var(--text-main);">
+          View All Services →
+        </a>
+      </div>
+
+      <div class="flex gap-5 overflow-x-auto scroll-hide pb-4">
+
+        <div class="min-w-[260px] card rounded-[2rem] p-5">
+          <div class="image-hover rounded-[1.5rem] overflow-hidden mb-5">
+            <img src="https://images.unsplash.com/photo-1601121141461-9d6647bca1ed?auto=format&fit=crop&w=700&q=80" class="w-full h-44 object-cover" alt="Bangles">
+          </div>
+          <h3 class="brand-font text-2xl font-black">Bangles</h3>
+          <p class="text-sm section-text mt-2">Bridal, traditional, daily wear and party wear bangles.</p>
+        </div>
+
+        <div class="min-w-[260px] card rounded-[2rem] p-5">
+          <div class="image-hover rounded-[1.5rem] overflow-hidden mb-5">
+            <img src="https://images.unsplash.com/photo-1599643477877-530eb83abc8e?auto=format&fit=crop&w=700&q=80" class="w-full h-44 object-cover" alt="Jewellery">
+          </div>
+          <h3 class="brand-font text-2xl font-black">Jewellery</h3>
+          <p class="text-sm section-text mt-2">Necklaces, earrings, rings, chains and fashion sets.</p>
+        </div>
+
+        <div class="min-w-[260px] card rounded-[2rem] p-5">
+          <div class="image-hover rounded-[1.5rem] overflow-hidden mb-5">
+            <img src="https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&fit=crop&w=700&q=80" class="w-full h-44 object-cover" alt="Lipsticks">
+          </div>
+          <h3 class="brand-font text-2xl font-black">Lipsticks</h3>
+          <p class="text-sm section-text mt-2">Matte, glossy, nude, red and trendy beauty shades.</p>
+        </div>
+
+        <div class="min-w-[260px] card rounded-[2rem] p-5">
+          <div class="image-hover rounded-[1.5rem] overflow-hidden mb-5">
+            <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=700&q=80" class="w-full h-44 object-cover" alt="Nail Polish">
+          </div>
+          <h3 class="brand-font text-2xl font-black">Nail Polish</h3>
+          <p class="text-sm section-text mt-2">Glossy, colorful and premium nail polish collections.</p>
+        </div>
+
+        <div class="min-w-[260px] card rounded-[2rem] p-5">
+          <div class="image-hover rounded-[1.5rem] overflow-hidden mb-5">
+            <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=700&q=80" class="w-full h-44 object-cover" alt="Accessories">
+          </div>
+          <h3 class="brand-font text-2xl font-black">Accessories</h3>
+          <p class="text-sm section-text mt-2">Hair clips, bands, gifting items and girls collections.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Brand Story -->
+  <section class="section-cream py-20">
+    <div class="max-w-7xl mx-auto px-4 grid lg:grid-cols-2 gap-12 items-center">
+
+      <div class="relative">
+        <div class="absolute -top-6 -left-6 w-28 h-28 rounded-full" style="background: var(--gold-soft);"></div>
+
+        <div class="relative grid grid-cols-2 gap-4">
+          <div class="image-hover rounded-[2rem] overflow-hidden border-[10px] border-white shadow-xl">
+            <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=800&q=80" class="h-80 w-full object-cover" alt="Jewellery">
+          </div>
+
+          <div class="space-y-4 pt-10">
+            <div class="image-hover rounded-[2rem] overflow-hidden border-[10px] border-white shadow-xl">
+              <img src="https://images.unsplash.com/photo-1606760227091-3dd870d97f1d?auto=format&fit=crop&w=800&q=80" class="h-56 w-full object-cover" alt="Ladies collection">
+            </div>
+
+            <div class="bg-white rounded-[2rem] p-6 shadow-sm border" style="border-color: var(--border);">
+              <h3 class="brand-font text-3xl font-black">Luxury</h3>
+              <p class="text-sm font-black mt-1" style="color: var(--text-body);">Style • Quality • Trust</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <p class="section-label">About Noori</p>
+
+        <h2 class="brand-font text-4xl md:text-5xl section-title mt-2">
+          A Professional Shopping Place for Ladies & Girls
+        </h2>
+
+        <p class="section-text mt-6">
+          Noori Bangles brings all ladies essentials into one elegant shopping experience.
+          Customers can explore products clearly, check price and details, and send enquiries
+          directly to WhatsApp.
+        </p>
+
+        <div class="mt-8 grid grid-cols-2 gap-4">
+          <div class="card rounded-[2rem] p-6">
+            <h3 class="font-black text-lg">Clear Categories</h3>
+            <p class="text-sm section-text mt-2">
+              Bangles, jewellery, cosmetics and accessories organized properly.
+            </p>
+          </div>
+
+          <div class="card rounded-[2rem] p-6">
+            <h3 class="font-black text-lg">Easy Ordering</h3>
+            <p class="text-sm section-text mt-2">
+              Product details go directly to WhatsApp with one click.
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Products -->
+  <!-- Products -->
+<section id="products" class="section-white py-20">
+  <div class="max-w-7xl mx-auto px-4">
+
+    <div class="text-center max-w-3xl mx-auto mb-10">
+      <p class="section-label">Dynamic Products</p>
+
+      <h2 class="brand-font text-4xl md:text-5xl section-title mt-2">
+        Latest Collection
+      </h2>
+
+      <p class="section-text mt-4">
+        All products are loaded from Firebase. Admin can add, edit, delete,
+        feature and control first-appearing cards.
+      </p>
+    </div>
+
+    <!-- Filters -->
+    <div
+      class="rounded-[2rem] border shadow-sm p-4 md:p-6 mb-8"
+      style="background: var(--bg-main); border-color: var(--border);"
+    >
+      <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-7 gap-3">
+
+        <input
+          id="searchInput"
+          type="text"
+          placeholder="Search products..."
+          class="form-control col-span-2 lg:col-span-2 px-4 py-3 rounded-full"
+        />
+
+        <select id="categoryFilter" class="form-control px-4 py-3 rounded-full">
+          <option value="all">Category</option>
+        </select>
+
+        <select id="typeFilter" class="form-control px-4 py-3 rounded-full">
+          <option value="all">Type</option>
+        </select>
+
+        <select id="occasionFilter" class="form-control px-4 py-3 rounded-full">
+          <option value="all">Occasion</option>
+        </select>
+
+        <select id="priceFilter" class="form-control px-4 py-3 rounded-full">
+          <option value="all">Price</option>
+          <option value="0-199">Below ₹199</option>
+          <option value="200-499">₹200 - ₹499</option>
+          <option value="500-999">₹500 - ₹999</option>
+          <option value="1000-999999">Above ₹1000</option>
+        </select>
+
+        <select id="sortFilter" class="form-control px-4 py-3 rounded-full">
+          <option value="priority">Featured First</option>
+          <option value="newest">Newest First</option>
+          <option value="low-high">Price Low to High</option>
+          <option value="high-low">Price High to Low</option>
+        </select>
+
+      </div>
+
+      <div class="mt-4 flex flex-wrap gap-3">
+        <button id="clearFiltersBtn" class="btn btn-dark px-6 py-3">
+          Clear Filters
+        </button>
+
+        <p
+          id="productCount"
+          class="px-6 py-3 rounded-full bg-white font-black border"
+          style="color: var(--text-main); border-color: var(--border);"
+        >
+          Loading products...
+        </p>
+      </div>
+    </div>
+
+    <!-- Product Grid -->
+    <div id="productGrid" class="grid grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 md:gap-6"></div>
+
+    <!-- Empty State -->
+    <div id="emptyState" class="hidden text-center py-16">
+      <div
+        class="w-20 h-20 mx-auto rounded-full flex items-center justify-center text-4xl mb-5"
+        style="background: var(--bg-cream);"
+      >
+        🛍️
+      </div>
+
+      <h3 class="brand-font text-3xl font-black">
+        No products found
+      </h3>
+
+      <p class="section-text mt-2">
+        Add products from admin panel or try another filter.
+      </p>
+    </div>
+
+    <!-- Load More -->
+    <div class="text-center mt-10">
+      <button id="loadMoreBtn" class="hidden btn btn-white px-8 py-4">
+        Load More Products
+      </button>
+    </div>
+
+  </div>
+</section>
+
+<!-- Product Modal -->
+<div id="productModal" class="hidden fixed inset-0 z-[100] bg-black/60 backdrop-blur-sm p-4 overflow-y-auto">
+  <div class="min-h-full flex items-center justify-center">
+    <div class="modal-content-box max-w-4xl w-full rounded-[2rem] overflow-hidden shadow-2xl relative bg-white">
+
+      <button
+        id="closeModalBtn"
+        class="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-white border shadow-sm font-black"
+        style="color: var(--text-main); border-color: var(--border);"
+      >
+        ×
+      </button>
+
+      <div id="modalContent" class="grid md:grid-cols-2"></div>
+
+    </div>
+  </div>
+</div>
+
+  <!-- Premium Services -->
+  <section class="section-cream py-20">
+    <div class="max-w-7xl mx-auto px-4">
+
+      <div class="text-center max-w-3xl mx-auto mb-10">
+        <p class="section-label">Our Services</p>
+        <h2 class="brand-font text-4xl md:text-5xl section-title mt-2">
+          Customer Friendly Shopping
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6">
+        <div class="card rounded-[2rem] p-6">
+          <div class="w-14 h-14 rounded-2xl flex items-center justify-center font-black mb-5" style="background: var(--gold-soft); color: var(--text-main);">
+            01
+          </div>
+          <h3 class="font-black text-lg">Product Display</h3>
+          <p class="text-sm section-text mt-2">
+            Products are shown clearly with image, price and details.
+          </p>
+        </div>
+
+        <div class="card rounded-[2rem] p-6">
+          <div class="w-14 h-14 rounded-2xl flex items-center justify-center font-black mb-5" style="background: var(--gold-soft); color: var(--text-main);">
+            02
+          </div>
+          <h3 class="font-black text-lg">WhatsApp Order</h3>
+          <p class="text-sm section-text mt-2">
+            Customers can send selected product details instantly.
+          </p>
+        </div>
+
+        <div class="card rounded-[2rem] p-6">
+          <div class="w-14 h-14 rounded-2xl flex items-center justify-center font-black mb-5" style="background: var(--gold-soft); color: var(--text-main);">
+            03
+          </div>
+          <h3 class="font-black text-lg">Advanced Filters</h3>
+          <p class="text-sm section-text mt-2">
+            Filter by category, type, occasion, price and search.
+          </p>
+        </div>
+
+        <div class="card rounded-[2rem] p-6">
+          <div class="w-14 h-14 rounded-2xl flex items-center justify-center font-black mb-5" style="background: var(--gold-soft); color: var(--text-main);">
+            04
+          </div>
+          <h3 class="font-black text-lg">Admin Control</h3>
+          <p class="text-sm section-text mt-2">
+            Admin can modify, delete and feature product cards.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section-white py-20">
+    <div class="max-w-7xl mx-auto px-4">
+      <div class="relative overflow-hidden rounded-[2.5rem] section-dark p-8 md:p-14 text-center shadow-xl">
+
+        <div class="absolute -top-20 -left-20 w-72 h-72 rounded-full blur-3xl" style="background: rgba(212, 160, 23, 0.18);"></div>
+        <div class="absolute -bottom-20 -right-20 w-72 h-72 rounded-full blur-3xl" style="background: rgba(247, 215, 122, 0.16);"></div>
+
+        <div class="relative">
+          <p class="text-sm font-black uppercase tracking-[0.25em] dark-muted">
+            Easy Order
+          </p>
+
+          <h2 class="brand-font text-4xl md:text-5xl font-black mt-3">
+            Like a Product? Send It on WhatsApp
+          </h2>
+
+          <p class="dark-muted max-w-2xl mx-auto mt-5 leading-7">
+            Customers can choose any product and send complete details directly
+            to Noori Bangles through WhatsApp.
+          </p>
+
+          <div class="mt-8 flex justify-center flex-wrap gap-4">
+            <a href="tel:9951895105" class="btn btn-white px-8 py-4">
+              Call: 99518 95105
+            </a>
+
+            <a
+              href="https://wa.me/919951895105?text=Hi%20Noori%20Bangles,%20I%20want%20to%20buy%20a%20product."
+              target="_blank"
+              class="btn btn-gold shine px-8 py-4"
+            >
+              WhatsApp Now
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="section-cream border-t" style="border-color: var(--border);">
+    <div class="max-w-7xl mx-auto px-4 py-14 grid grid-cols-2 lg:grid-cols-5 gap-8">
+
+      <div class="col-span-2">
+        <a href="index.html" class="flex items-center gap-3">
+          <div class="relative w-14 h-14">
+            <div class="absolute inset-0 rounded-full logo-ring"></div>
+            <div class="absolute inset-[4px] rounded-full bg-white flex items-center justify-center">
+              <span class="brand-font text-2xl font-black" style="color: var(--text-main);">NB</span>
+            </div>
+          </div>
+
+          <div>
+            <h2 class="brand-font text-3xl font-black leading-none">
+              Noori Bangles
+            </h2>
+            <p class="text-[11px] font-black tracking-[0.22em] uppercase" style="color: var(--text-body);">
+              Premium Ladies Emporium
+            </p>
+          </div>
+        </a>
+
+        <p class="section-text mt-5 max-w-md">
+          Premium destination for bangles, jewellery, cosmetics, lipsticks, nail polish,
+          hair accessories, girls fashion items and ladies essentials.
+        </p>
+
+        <div class="flex gap-3 mt-6">
+          <a href="tel:9951895105" class="w-11 h-11 rounded-full bg-white border flex items-center justify-center font-black footer-link" style="border-color: var(--border);">
+            <i class="fa-solid fa-phone-volume" style="color: var(--text-main);"></i>
+          </a>
+
+          <a href="https://wa.me/919951895105" target="_blank" class="w-11 h-11 rounded-full btn-dark flex items-center justify-center font-black">
+            <i class="fab fa-whatsapp" style="color: green; font-size: 40px;"></i>
+          </a>
+
+          <a href="#products" class="w-11 h-11 rounded-full flex items-center justify-center font-black" style="background: var(--gold-soft); color: var(--text-main); border: 1px solid var(--border);">
+            ₹
+          </a>
+        </div>
+      </div>
+
+      <div>
+        <h3 class="font-black mb-4">Pages</h3>
+        <div class="grid gap-3 text-sm font-semibold">
+          <a href="index.html" class="footer-link">Home</a>
+          <a href="about.html" class="footer-link">About</a>
+          <a href="services.html" class="footer-link">Services</a>
+          <a href="contact.html" class="footer-link">Contact</a>
+        </div>
+      </div>
+
+      <div>
+        <h3 class="font-black mb-4">Collections</h3>
+        <div class="grid gap-3 text-sm font-semibold">
+          <a href="#products" class="footer-link">Bangles</a>
+          <a href="#products" class="footer-link">Jewellery</a>
+          <a href="#products" class="footer-link">Cosmetics</a>
+          <a href="#products" class="footer-link">Accessories</a>
+        </div>
+      </div>
+
+      <div>
+        <h3 class="font-black mb-4">Contact</h3>
+        <div class="grid gap-3 text-sm font-semibold">
+          <a href="tel:9951895105" class="footer-link">99518 95105</a>
+          <a href="https://wa.me/919951895105" target="_blank" class="footer-link">WhatsApp Order</a>
+          <span class="muted-text">Ladies Emporium</span>
+          <span class="muted-text">Premium Collection Store</span>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="border-t" style="border-color: var(--border);">
+      <div class="max-w-7xl mx-auto px-4 py-5 flex flex-col md:flex-row items-center justify-between gap-3 text-sm font-semibold muted-text">
+        <p>© 2026 Noori Bangles. All rights reserved.</p>
+        <p>Premium ladies shopping experience.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Buttons -->
+  <div class="fixed bottom-4 left-4 right-4 z-50 md:hidden grid grid-cols-2 gap-3">
+    <a href="tel:9951895105" class="btn btn-white py-4 shadow-xl">
+      Call Now
+    </a>
+    <a href="https://wa.me/919951895105" target="_blank" class="btn btn-dark py-4 shadow-xl">
+      WhatsApp
+    </a>
+  </div>
+
+  <div class="hidden md:grid fixed bottom-6 right-6 z-50 gap-3">
+    <a href="tel:9951895105" class="w-14 h-14 rounded-full btn-white flex items-center justify-center shadow-xl font-black hover:scale-110 transition">
+        <i class="fa-solid fa-phone-volume" style="color: var(--text-main);"></i>
+    </a>
+    <a href="https://wa.me/919951895105" target="_blank" class="w-14 h-14 rounded-full btn-dark flex items-center justify-center shadow-xl font-black hover:scale-110 transition">
+        <i class="fab fa-whatsapp" style="color: green; font-size: 24px;"></i>
+    </a>
+  </div>
+
+  <!-- Product Modal -->
+  <div id="productModal" class="hidden fixed inset-0 z-[100] bg-black/60 backdrop-blur-sm p-4 overflow-y-auto">
+    <div class="min-h-full flex items-center justify-center">
+      <div class="modal-content-box max-w-4xl w-full rounded-[2rem] overflow-hidden shadow-2xl relative">
+
+        <button
+          id="closeModalBtn"
+          class="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-white border shadow-sm font-black"
+          style="color: var(--text-main); border-color: var(--border);"
+        >
+          ×
+        </button>
+
+        <div id="modalContent" class="grid md:grid-cols-2"></div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Firebase + Product Logic -->
+  <script type="module">
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-app.js";
+
+  import {
+    getFirestore,
+    collection,
+    getDocs
+  } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore.js";
+
+  const firebaseConfig = {
+    apiKey: "AIzaSyAKbAyr9BvsB5khIYmJbQ48DNy8yOjojGw",
+    authDomain: "nooribangles-a1d0d.firebaseapp.com",
+    projectId: "nooribangles-a1d0d",
+    storageBucket: "nooribangles-a1d0d.firebasestorage.app",
+    messagingSenderId: "764783392895",
+    appId: "1:764783392895:web:50651b07a128ecc7bae74a"
+  };
+
+  const app = initializeApp(firebaseConfig);
+  const db = getFirestore(app);
+
+  const WHATSAPP_NUMBER = "919951895105";
+  const PAGE_SIZE = 8;
+
+  let allProducts = [];
+  let filteredProducts = [];
+  let visibleCount = PAGE_SIZE;
+
+  const productGrid = document.getElementById("productGrid");
+  const emptyState = document.getElementById("emptyState");
+  const loadMoreBtn = document.getElementById("loadMoreBtn");
+  const productCount = document.getElementById("productCount");
+
+  const searchInput = document.getElementById("searchInput");
+  const categoryFilter = document.getElementById("categoryFilter");
+  const typeFilter = document.getElementById("typeFilter");
+  const occasionFilter = document.getElementById("occasionFilter");
+  const priceFilter = document.getElementById("priceFilter");
+  const sortFilter = document.getElementById("sortFilter");
+  const clearFiltersBtn = document.getElementById("clearFiltersBtn");
+
+  const productModal = document.getElementById("productModal");
+  const modalContent = document.getElementById("modalContent");
+  const closeModalBtn = document.getElementById("closeModalBtn");
+
+  const menuBtn = document.getElementById("menuBtn");
+  const mobileMenu = document.getElementById("mobileMenu");
+
+  if (menuBtn && mobileMenu) {
+    menuBtn.addEventListener("click", () => {
+      mobileMenu.classList.toggle("hidden");
+    });
+  }
+
+  function getDateValue(value) {
+    if (!value) return 0;
+
+    if (typeof value === "number") {
+      return value;
+    }
+
+    if (value.seconds) {
+      return value.seconds * 1000;
+    }
+
+    return Number(value) || 0;
+  }
+
+  function formatPrice(value) {
+    return Number(value || 0).toLocaleString("en-IN");
+  }
+
+  function createWhatsAppLink(product) {
+    const message = `
+Hi Noori Bangles,
+
+I want to buy this product:
+
+Product: ${product.title}
+Category: ${product.category}
+Type: ${product.type}
+Price: ₹${product.price}
+Old Price: ${product.oldPrice ? "₹" + product.oldPrice : "Not mentioned"}
+Color: ${product.color || "Not mentioned"}
+Material: ${product.material || "Not mentioned"}
+Occasion: ${product.occasion || "Not mentioned"}
+Stock: ${product.stockStatus || "Not mentioned"}
+
+Please send more details.
+    `;
+
+    return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+  }
+
+  function fillSelectOptions(selectElement, values, defaultLabel) {
+    if (!selectElement) return;
+
+    const currentValue = selectElement.value;
+    const uniqueValues = [...new Set(values.filter(Boolean))].sort();
+
+    selectElement.innerHTML = `<option value="all">${defaultLabel}</option>`;
+
+    uniqueValues.forEach((value) => {
+      const option = document.createElement("option");
+      option.value = value;
+      option.textContent = value;
+      selectElement.appendChild(option);
+    });
+
+    const hasCurrentValue = [...selectElement.options].some(option => option.value === currentValue);
+
+    if (hasCurrentValue) {
+      selectElement.value = currentValue;
+    }
+  }
+
+  function setupFilterOptions() {
+    fillSelectOptions(categoryFilter, allProducts.map(product => product.category), "Category");
+    fillSelectOptions(typeFilter, allProducts.map(product => product.type), "Type");
+    fillSelectOptions(occasionFilter, allProducts.map(product => product.occasion), "Occasion");
+  }
+
+  function renderProducts(products) {
+    productGrid.innerHTML = "";
+
+    const productsToShow = products.slice(0, visibleCount);
+
+    productCount.textContent = `${products.length} product${products.length !== 1 ? "s" : ""} found`;
+
+    if (products.length === 0) {
+      emptyState.classList.remove("hidden");
+      loadMoreBtn.classList.add("hidden");
+      return;
+    }
+
+    emptyState.classList.add("hidden");
+
+    productsToShow.forEach((product) => {
+      const price = Number(product.price || 0);
+      const oldPrice = Number(product.oldPrice || 0);
+
+      const discount = oldPrice > price && price > 0
+        ? Math.round(((oldPrice - price) / oldPrice) * 100)
+        : 0;
+
+      const card = document.createElement("div");
+      card.className = "card rounded-[2rem] overflow-hidden bg-white border shadow-sm";
+      card.style.borderColor = "#ead9aa";
+
+      card.innerHTML = `
+        <div class="relative overflow-hidden bg-[#fff6dd]">
+          <img
+            src="${product.imageUrl || ""}"
+            alt="${product.title || "Product"}"
+            class="w-full h-44 md:h-60 object-cover transition duration-500 hover:scale-105"
+            onerror="this.src='https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=900&q=80'"
+          />
+
+          <div class="absolute top-3 left-3 flex flex-col gap-2">
+            ${product.isFeatured ? `
+              <span class="px-3 py-1 rounded-full bg-white text-[#111827] text-[10px] md:text-xs font-black shadow border border-[#ead9aa]">
+                Featured
+              </span>
+            ` : ""}
+
+            ${discount > 0 ? `
+              <span class="px-3 py-1 rounded-full bg-[#111827] text-white text-[10px] md:text-xs font-black shadow">
+                ${discount}% OFF
+              </span>
+            ` : ""}
+          </div>
+
+          ${product.isTrending ? `
+            <span class="absolute top-3 right-3 px-3 py-1 rounded-full bg-[#fff0b8] text-[#111827] text-[10px] md:text-xs font-black shadow border border-[#ead9aa]">
+              Trending
+            </span>
+          ` : ""}
+        </div>
+
+        <div class="p-4 md:p-5">
+          <div class="flex items-center justify-between gap-2">
+            <p class="text-[11px] md:text-xs font-black text-[#8a5a00] uppercase tracking-wide">
+              ${product.category || "Product"}
+            </p>
+
+            <p class="text-[11px] md:text-xs font-bold text-[#6b7280]">
+              ${product.type || ""}
+            </p>
+          </div>
+
+          <h3 class="brand-font text-lg md:text-2xl font-black text-[#111827] mt-2 line-clamp-2 min-h-[52px] md:min-h-[64px]">
+            ${product.title || "Untitled Product"}
+          </h3>
+
+          <div class="flex items-center gap-2 mt-3">
+            <span class="text-xl md:text-2xl font-black text-[#111827]">
+              ₹${formatPrice(price)}
+            </span>
+
+            ${oldPrice ? `
+              <span class="text-xs md:text-sm text-[#6b7280] line-through">
+                ₹${formatPrice(oldPrice)}
+              </span>
+            ` : ""}
+          </div>
+
+          <div class="mt-3 flex flex-wrap gap-2">
+            <span class="text-[10px] md:text-xs px-3 py-1 rounded-full bg-[#fff6dd] text-[#111827] font-black border border-[#ead9aa]">
+              ${product.color || "Color"}
+            </span>
+
+            <span class="text-[10px] md:text-xs px-3 py-1 rounded-full bg-white text-[#111827] font-black border border-[#ead9aa]">
+              ${product.occasion || "Occasion"}
+            </span>
+          </div>
+
+          <div class="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-2">
+            <button
+              data-id="${product.id}"
+              class="quickViewBtn px-3 py-3 rounded-full bg-white text-[#111827] font-black text-xs md:text-sm border border-[#ead9aa] hover:bg-[#fff6dd] transition"
+            >
+              Quick View
+            </button>
+
+            <a
+              href="${createWhatsAppLink(product)}"
+              target="_blank"
+              class="px-3 py-3 rounded-full bg-[#111827] text-white font-black text-xs md:text-sm text-center hover:bg-black transition"
+            >
+              Buy Now
+            </a>
+          </div>
+        </div>
+      `;
+
+      productGrid.appendChild(card);
+    });
+
+    document.querySelectorAll(".quickViewBtn").forEach((button) => {
+      button.addEventListener("click", () => {
+        const product = allProducts.find(item => item.id === button.dataset.id);
+        openModal(product);
+      });
+    });
+
+    if (visibleCount < products.length) {
+      loadMoreBtn.classList.remove("hidden");
+    } else {
+      loadMoreBtn.classList.add("hidden");
+    }
+  }
+
+  function openModal(product) {
+    if (!product) return;
+
+    const price = Number(product.price || 0);
+    const oldPrice = Number(product.oldPrice || 0);
+
+    modalContent.innerHTML = `
+      <div class="bg-[#fff6dd]">
+        <img
+          src="${product.imageUrl || ""}"
+          alt="${product.title || "Product"}"
+          class="w-full h-full min-h-[360px] object-cover"
+          onerror="this.src='https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=900&q=80'"
+        />
+      </div>
+
+      <div class="p-6 md:p-8 bg-white">
+        <p class="text-sm font-black text-[#8a5a00] uppercase tracking-[0.25em]">
+          ${product.category || "Product"}
+        </p>
+
+        <h3 class="brand-font text-4xl font-black text-[#111827] mt-2">
+          ${product.title || "Untitled Product"}
+        </h3>
+
+        <div class="flex items-center gap-3 mt-4">
+          <span class="text-3xl font-black text-[#111827]">
+            ₹${formatPrice(price)}
+          </span>
+
+          ${oldPrice ? `
+            <span class="text-lg text-[#6b7280] line-through">
+              ₹${formatPrice(oldPrice)}
+            </span>
+          ` : ""}
+        </div>
+
+        <p class="text-[#374151] leading-7 mt-5">
+          ${product.description || "Premium product from Noori Bangles collection."}
+        </p>
+
+        <div class="grid grid-cols-2 gap-3 mt-6 text-sm">
+          <div class="bg-[#fffaf0] rounded-2xl p-4 border border-[#ead9aa]">
+            <p class="text-[#6b7280] font-bold">Type</p>
+            <p class="font-black text-[#111827]">${product.type || "Not mentioned"}</p>
+          </div>
+
+          <div class="bg-[#fffaf0] rounded-2xl p-4 border border-[#ead9aa]">
+            <p class="text-[#6b7280] font-bold">Color</p>
+            <p class="font-black text-[#111827]">${product.color || "Not mentioned"}</p>
+          </div>
+
+          <div class="bg-[#fffaf0] rounded-2xl p-4 border border-[#ead9aa]">
+            <p class="text-[#6b7280] font-bold">Material</p>
+            <p class="font-black text-[#111827]">${product.material || "Not mentioned"}</p>
+          </div>
+
+          <div class="bg-[#fffaf0] rounded-2xl p-4 border border-[#ead9aa]">
+            <p class="text-[#6b7280] font-bold">Stock</p>
+            <p class="font-black text-[#111827]">${product.stockStatus || "Not mentioned"}</p>
+          </div>
+        </div>
+
+        <div class="mt-7 grid grid-cols-2 gap-3">
+          <a
+            href="tel:9951895105"
+            class="py-4 rounded-full bg-white text-[#111827] text-center font-black border border-[#ead9aa]"
+          >
+            Call
+          </a>
+
+          <a
+            href="${createWhatsAppLink(product)}"
+            target="_blank"
+            class="py-4 rounded-full bg-[#111827] text-white text-center font-black"
+          >
+            Buy on WhatsApp
+          </a>
+        </div>
+      </div>
+    `;
+
+    productModal.classList.remove("hidden");
+    document.body.classList.add("overflow-hidden");
+  }
+
+  function closeModal() {
+    productModal.classList.add("hidden");
+    document.body.classList.remove("overflow-hidden");
+  }
+
+  closeModalBtn.addEventListener("click", closeModal);
+
+  productModal.addEventListener("click", (event) => {
+    if (event.target === productModal) {
+      closeModal();
+    }
+  });
+
+  function applyFilters() {
+    const searchValue = searchInput.value.toLowerCase().trim();
+    const categoryValue = categoryFilter.value;
+    const typeValue = typeFilter.value;
+    const occasionValue = occasionFilter.value;
+    const priceValue = priceFilter.value;
+    const sortValue = sortFilter.value;
+
+    filteredProducts = [...allProducts];
+
+    if (searchValue) {
+      filteredProducts = filteredProducts.filter((product) => {
+        const searchableText = `
+          ${product.title}
+          ${product.category}
+          ${product.type}
+          ${product.price}
+          ${product.oldPrice}
+          ${product.color}
+          ${product.material}
+          ${product.occasion}
+          ${product.stockStatus}
+          ${product.description}
+          ${(product.tags || []).join(" ")}
+        `.toLowerCase();
+
+        return searchableText.includes(searchValue);
+      });
+    }
+
+    if (categoryValue !== "all") {
+      filteredProducts = filteredProducts.filter(product => product.category === categoryValue);
+    }
+
+    if (typeValue !== "all") {
+      filteredProducts = filteredProducts.filter(product => product.type === typeValue);
+    }
+
+    if (occasionValue !== "all") {
+      filteredProducts = filteredProducts.filter(product => product.occasion === occasionValue);
+    }
+
+    if (priceValue !== "all") {
+      const [min, max] = priceValue.split("-").map(Number);
+
+      filteredProducts = filteredProducts.filter(product => {
+        const price = Number(product.price || 0);
+        return price >= min && price <= max;
+      });
+    }
+
+    if (sortValue === "priority") {
+      filteredProducts.sort((a, b) => {
+        const featuredSort = Number(Boolean(b.isFeatured)) - Number(Boolean(a.isFeatured));
+
+        if (featuredSort !== 0) {
+          return featuredSort;
+        }
+
+        const priorityA = typeof a.priority === "number" ? a.priority : 999;
+        const priorityB = typeof b.priority === "number" ? b.priority : 999;
+
+        return priorityA - priorityB;
+      });
+    }
+
+    if (sortValue === "newest") {
+      filteredProducts.sort((a, b) => getDateValue(b.createdAt) - getDateValue(a.createdAt));
+    }
+
+    if (sortValue === "low-high") {
+      filteredProducts.sort((a, b) => Number(a.price || 0) - Number(b.price || 0));
+    }
+
+    if (sortValue === "high-low") {
+      filteredProducts.sort((a, b) => Number(b.price || 0) - Number(a.price || 0));
+    }
+
+    visibleCount = PAGE_SIZE;
+    renderProducts(filteredProducts);
+  }
+
+  async function loadProductsFromFirebase() {
+    try {
+      const snapshot = await getDocs(collection(db, "products"));
+
+      allProducts = snapshot.docs.map((document) => ({
+        id: document.id,
+        ...document.data()
+      }));
+
+      allProducts.sort((a, b) => {
+        const priorityA = typeof a.priority === "number" ? a.priority : 999;
+        const priorityB = typeof b.priority === "number" ? b.priority : 999;
+
+        return priorityA - priorityB;
+      });
+
+      setupFilterOptions();
+      applyFilters();
+
+      console.log("Firebase products loaded:", allProducts);
+
+    } catch (error) {
+      console.error("Firebase product loading error:", error);
+
+      allProducts = [];
+      filteredProducts = [];
+
+      productCount.textContent = "0 products found";
+      emptyState.classList.remove("hidden");
+      loadMoreBtn.classList.add("hidden");
+
+      alert("Products not loading. Check Firestore rules and Firebase config.");
+    }
+  }
+
+  [
+    searchInput,
+    categoryFilter,
+    typeFilter,
+    occasionFilter,
+    priceFilter,
+    sortFilter
+  ].forEach((input) => {
+    input.addEventListener("input", applyFilters);
+    input.addEventListener("change", applyFilters);
+  });
+
+  clearFiltersBtn.addEventListener("click", () => {
+    searchInput.value = "";
+    categoryFilter.value = "all";
+    typeFilter.value = "all";
+    occasionFilter.value = "all";
+    priceFilter.value = "all";
+    sortFilter.value = "priority";
+
+    applyFilters();
+  });
+
+  loadMoreBtn.addEventListener("click", () => {
+    visibleCount += PAGE_SIZE;
+    renderProducts(filteredProducts);
+  });
+
+  loadProductsFromFirebase();
+</script>
+
+</body>
+</html>

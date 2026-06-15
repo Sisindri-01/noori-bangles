@@ -1,0 +1,943 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Products | Noori Bangles</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Inter:wght@400;500;600;700;800;900&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    :root {
+      --bg-main: #fffaf0;
+      --bg-white: #ffffff;
+      --bg-cream: #fff8e8;
+      --gold-soft: #fff0b8;
+      --gold: #d4a017;
+      --gold-dark: #8a5a00;
+      --text-main: #111827;
+      --text-body: #374151;
+      --text-muted: #6b7280;
+      --border: #ead9aa;
+      --dark: #111827;
+      --green: #16a34a;
+    }
+
+    * {
+      box-sizing: border-box;
+      font-family: "Inter", sans-serif;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg-main);
+      color: var(--text-main);
+    }
+
+    .brand-font {
+      font-family: "Playfair Display", serif;
+    }
+
+    .section-label {
+      color: var(--gold-dark);
+      font-weight: 900;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      font-size: 0.78rem;
+    }
+
+    .section-title {
+      color: var(--text-main);
+      font-weight: 900;
+      line-height: 1.05;
+    }
+
+    .section-text {
+      color: var(--text-body);
+      line-height: 1.8;
+    }
+
+    .card {
+      background: var(--bg-white);
+      border: 1px solid var(--border);
+      box-shadow: 0 18px 45px rgba(17, 24, 39, 0.08);
+      transition: 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-7px);
+      box-shadow: 0 28px 70px rgba(138, 90, 0, 0.15);
+    }
+
+    .form-control {
+      background: #ffffff;
+      color: var(--text-main);
+      border: 1px solid var(--border);
+      outline: none;
+      font-weight: 700;
+    }
+
+    .form-control::placeholder {
+      color: var(--text-muted);
+    }
+
+    .form-control:focus {
+      border-color: var(--gold);
+      box-shadow: 0 0 0 3px rgba(212, 160, 23, 0.18);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 999px;
+      font-weight: 900;
+      transition: 0.25s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-dark {
+      background: var(--dark);
+      color: #ffffff;
+    }
+
+    .btn-white {
+      background: #ffffff;
+      color: var(--text-main);
+      border: 1px solid var(--border);
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, #fff1a8, #f7d77a, #d4a017);
+      color: var(--text-main);
+      border: 1px solid var(--gold);
+    }
+
+    .btn-green {
+      background: var(--green);
+      color: #ffffff;
+    }
+
+    .line-clamp-2 {
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .nav-link {
+      color: var(--text-main);
+      font-weight: 800;
+      position: relative;
+    }
+
+    .nav-link:hover {
+      color: var(--gold-dark);
+    }
+
+    .nav-link::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -8px;
+      width: 0;
+      height: 2px;
+      background: var(--gold);
+      transition: 0.3s;
+    }
+
+    .nav-link:hover::after {
+      width: 100%;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-xl border-b" style="border-color: var(--border);">
+    <div class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
+
+      <a href="index.html" class="flex items-center gap-3">
+        <div class="w-14 h-14 rounded-full flex items-center justify-center"
+             style="background: linear-gradient(135deg,#fff1a8,#d4a017,#8a5a00);">
+          <div class="w-11 h-11 rounded-full bg-white flex items-center justify-center">
+            <span class="brand-font text-xl font-black text-[#111827]">NB</span>
+          </div>
+        </div>
+
+        <div>
+          <h1 class="brand-font text-2xl font-black leading-none">
+            Noori Bangles
+          </h1>
+          <p class="text-[11px] font-black tracking-[0.2em] uppercase text-[#374151]">
+            Ladies Emporium
+          </p>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-8 text-sm">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="products.html" class="nav-link">Products</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="hidden md:flex items-center gap-3">
+        <a href="tel:9951895105" class="btn btn-white px-5 py-3">
+          Call
+        </a>
+
+        <a href="https://wa.me/919951895105" target="_blank" class="btn btn-dark px-5 py-3">
+          WhatsApp
+        </a>
+      </div>
+
+      <button
+        id="menuBtn"
+        class="lg:hidden w-11 h-11 rounded-full font-black"
+        style="background: var(--bg-cream); color: var(--text-main); border: 1px solid var(--border);"
+      >
+        ☰
+      </button>
+    </div>
+
+    <div id="mobileMenu" class="hidden lg:hidden bg-white border-t px-4 pb-5" style="border-color: var(--border);">
+      <div class="grid gap-4 pt-4 font-black">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="products.html">Products</a>
+        <a href="contact.html">Contact</a>
+
+        <div class="grid grid-cols-2 gap-3 pt-2">
+          <a href="tel:9951895105" class="btn btn-white py-3">Call</a>
+          <a href="https://wa.me/919951895105" target="_blank" class="btn btn-dark py-3">WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Hero -->
+  <section class="py-16 md:py-20 bg-white border-b" style="border-color: var(--border);">
+    <div class="max-w-7xl mx-auto px-4 grid lg:grid-cols-2 gap-10 items-center">
+
+      <div>
+        <p class="section-label">Noori Products</p>
+
+        <h2 class="brand-font text-5xl md:text-6xl section-title mt-3">
+          Explore Our Full Collection
+        </h2>
+
+        <p class="section-text mt-5 max-w-xl">
+          Browse all latest products from Noori Bangles. Search, filter by category,
+          type, occasion, price and order directly through WhatsApp.
+        </p>
+
+        <div class="mt-8 flex flex-wrap gap-4">
+          <a href="#products" class="btn btn-gold px-8 py-4">
+            View Products
+          </a>
+
+          <a href="https://wa.me/919951895105" target="_blank" class="btn btn-dark px-8 py-4">
+            Contact Store
+          </a>
+        </div>
+      </div>
+
+      <div class="card rounded-[2rem] p-4">
+        <img
+          src="https://images.unsplash.com/photo-1601121141461-9d6647bca1ed?auto=format&fit=crop&w=1200&q=80"
+          alt="Noori Bangles Collection"
+          class="w-full h-[330px] object-cover rounded-[1.5rem]"
+        />
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section id="products" class="py-20">
+    <div class="max-w-7xl mx-auto px-4">
+
+      <div class="text-center max-w-3xl mx-auto mb-10">
+        <p class="section-label">Dynamic Products</p>
+
+        <h2 class="brand-font text-4xl md:text-5xl section-title mt-2">
+          All Products
+        </h2>
+
+        <p class="section-text mt-4">
+          Products are loaded only from Firebase. No hardcoded product cards.
+        </p>
+      </div>
+
+      <!-- Filters -->
+      <div
+        class="rounded-[2rem] border shadow-sm p-4 md:p-6 mb-8 bg-white"
+        style="border-color: var(--border);"
+      >
+        <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-7 gap-3">
+
+          <input
+            id="searchInput"
+            type="text"
+            placeholder="Search products..."
+            class="form-control col-span-2 lg:col-span-2 px-4 py-3 rounded-full"
+          />
+
+          <select id="categoryFilter" class="form-control px-4 py-3 rounded-full">
+            <option value="all">Category</option>
+          </select>
+
+          <select id="typeFilter" class="form-control px-4 py-3 rounded-full">
+            <option value="all">Type</option>
+          </select>
+
+          <select id="occasionFilter" class="form-control px-4 py-3 rounded-full">
+            <option value="all">Occasion</option>
+          </select>
+
+          <select id="priceFilter" class="form-control px-4 py-3 rounded-full">
+            <option value="all">Price</option>
+            <option value="0-199">Below ₹199</option>
+            <option value="200-499">₹200 - ₹499</option>
+            <option value="500-999">₹500 - ₹999</option>
+            <option value="1000-999999">Above ₹1000</option>
+          </select>
+
+          <select id="sortFilter" class="form-control px-4 py-3 rounded-full">
+            <option value="priority">Featured First</option>
+            <option value="newest">Newest First</option>
+            <option value="low-high">Price Low to High</option>
+            <option value="high-low">Price High to Low</option>
+          </select>
+
+        </div>
+
+        <div class="mt-4 flex flex-wrap gap-3">
+          <button id="clearFiltersBtn" class="btn btn-dark px-6 py-3">
+            Clear Filters
+          </button>
+
+          <p
+            id="productCount"
+            class="px-6 py-3 rounded-full bg-white font-black border"
+            style="color: var(--text-main); border-color: var(--border);"
+          >
+            Loading products...
+          </p>
+        </div>
+      </div>
+
+      <!-- Product Grid -->
+      <div id="productGrid" class="grid grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 md:gap-6"></div>
+
+      <!-- Empty State -->
+      <div id="emptyState" class="hidden text-center py-16">
+        <div
+          class="w-20 h-20 mx-auto rounded-full flex items-center justify-center text-4xl mb-5"
+          style="background: var(--bg-cream);"
+        >
+          🛍️
+        </div>
+
+        <h3 class="brand-font text-3xl font-black">
+          No products found
+        </h3>
+
+        <p class="section-text mt-2">
+          Add products from admin panel or try another filter.
+        </p>
+      </div>
+
+      <!-- Load More -->
+      <div class="text-center mt-10">
+        <button id="loadMoreBtn" class="hidden btn btn-white px-8 py-4">
+          Load More Products
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-white border-t" style="border-color: var(--border);">
+    <div class="max-w-7xl mx-auto px-4 py-12 grid grid-cols-2 lg:grid-cols-4 gap-8">
+
+      <div class="col-span-2">
+        <h2 class="brand-font text-3xl font-black">
+          Noori Bangles
+        </h2>
+
+        <p class="section-text mt-4 max-w-md">
+          Premium ladies emporium for bangles, jewellery, cosmetics, lipsticks,
+          nail polish, hair accessories and girls fashion items.
+        </p>
+      </div>
+
+      <div>
+        <h3 class="font-black mb-4">Pages</h3>
+        <div class="grid gap-3 text-sm font-semibold text-[#374151]">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="services.html">Services</a>
+          <a href="products.html">Products</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+
+      <div>
+        <h3 class="font-black mb-4">Contact</h3>
+        <div class="grid gap-3 text-sm font-semibold text-[#374151]">
+          <a href="tel:9951895105">99518 95105</a>
+          <a href="https://wa.me/919951895105" target="_blank">WhatsApp Order</a>
+        </div>
+      </div>
+
+    </div>
+     <div class="border-t" style="border-color: var(--border);">
+      <div class="max-w-7xl mx-auto px-4 py-5 flex flex-col md:flex-row items-center justify-between gap-3 text-sm font-semibold muted-text">
+        <p>© 2026 Noori Bangles. All rights reserved.</p>
+        <p>Premium ladies shopping experience.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Mobile Buttons -->
+  <div class="fixed bottom-4 left-4 right-4 z-50 md:hidden grid grid-cols-2 gap-3">
+    <a href="tel:9951895105" class="btn btn-white py-4 shadow-xl">
+      Call Now
+    </a>
+
+    <a href="https://wa.me/919951895105" target="_blank" class="btn btn-dark py-4 shadow-xl">
+      WhatsApp
+    </a>
+  </div>
+
+  <!-- Product Modal -->
+  <div id="productModal" class="hidden fixed inset-0 z-[100] bg-black/60 backdrop-blur-sm p-4 overflow-y-auto">
+    <div class="min-h-full flex items-center justify-center">
+      <div class="max-w-4xl w-full rounded-[2rem] overflow-hidden shadow-2xl relative bg-white">
+
+        <button
+          id="closeModalBtn"
+          class="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-white border shadow-sm font-black"
+          style="color: var(--text-main); border-color: var(--border);"
+        >
+          ×
+        </button>
+
+        <div id="modalContent" class="grid md:grid-cols-2"></div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Firebase Product Logic -->
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-app.js";
+
+    import {
+      getFirestore,
+      collection,
+      getDocs
+    } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore.js";
+
+    const firebaseConfig = {
+      apiKey: "AIzaSyAKbAyr9BvsB5khIYmJbQ48DNy8yOjojGw",
+      authDomain: "nooribangles-a1d0d.firebaseapp.com",
+      projectId: "nooribangles-a1d0d",
+      storageBucket: "nooribangles-a1d0d.firebasestorage.app",
+      messagingSenderId: "764783392895",
+      appId: "1:764783392895:web:50651b07a128ecc7bae74a"
+    };
+
+    const app = initializeApp(firebaseConfig);
+    const db = getFirestore(app);
+
+    const WHATSAPP_NUMBER = "919951895105";
+    const PAGE_SIZE = 8;
+
+    let allProducts = [];
+    let filteredProducts = [];
+    let visibleCount = PAGE_SIZE;
+
+    const productGrid = document.getElementById("productGrid");
+    const emptyState = document.getElementById("emptyState");
+    const loadMoreBtn = document.getElementById("loadMoreBtn");
+    const productCount = document.getElementById("productCount");
+
+    const searchInput = document.getElementById("searchInput");
+    const categoryFilter = document.getElementById("categoryFilter");
+    const typeFilter = document.getElementById("typeFilter");
+    const occasionFilter = document.getElementById("occasionFilter");
+    const priceFilter = document.getElementById("priceFilter");
+    const sortFilter = document.getElementById("sortFilter");
+    const clearFiltersBtn = document.getElementById("clearFiltersBtn");
+
+    const productModal = document.getElementById("productModal");
+    const modalContent = document.getElementById("modalContent");
+    const closeModalBtn = document.getElementById("closeModalBtn");
+
+    const menuBtn = document.getElementById("menuBtn");
+    const mobileMenu = document.getElementById("mobileMenu");
+
+    if (menuBtn && mobileMenu) {
+      menuBtn.addEventListener("click", () => {
+        mobileMenu.classList.toggle("hidden");
+      });
+    }
+
+    function getDateValue(value) {
+      if (!value) return 0;
+      if (typeof value === "number") return value;
+      if (value.seconds) return value.seconds * 1000;
+      return Number(value) || 0;
+    }
+
+    function formatPrice(value) {
+      return Number(value || 0).toLocaleString("en-IN");
+    }
+
+    function createWhatsAppLink(product) {
+      const message = `
+Hi Noori Bangles,
+
+I want to buy this product:
+
+Product: ${product.title}
+Category: ${product.category}
+Type: ${product.type}
+Price: ₹${product.price}
+Old Price: ${product.oldPrice ? "₹" + product.oldPrice : "Not mentioned"}
+Color: ${product.color || "Not mentioned"}
+Material: ${product.material || "Not mentioned"}
+Occasion: ${product.occasion || "Not mentioned"}
+Stock: ${product.stockStatus || "Not mentioned"}
+
+Please send more details.
+      `;
+
+      return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+    }
+
+    function fillSelectOptions(selectElement, values, defaultLabel) {
+      const currentValue = selectElement.value;
+      const uniqueValues = [...new Set(values.filter(Boolean))].sort();
+
+      selectElement.innerHTML = `<option value="all">${defaultLabel}</option>`;
+
+      uniqueValues.forEach((value) => {
+        const option = document.createElement("option");
+        option.value = value;
+        option.textContent = value;
+        selectElement.appendChild(option);
+      });
+
+      const hasCurrentValue = [...selectElement.options].some(option => option.value === currentValue);
+
+      if (hasCurrentValue) {
+        selectElement.value = currentValue;
+      }
+    }
+
+    function setupFilterOptions() {
+      fillSelectOptions(categoryFilter, allProducts.map(product => product.category), "Category");
+      fillSelectOptions(typeFilter, allProducts.map(product => product.type), "Type");
+      fillSelectOptions(occasionFilter, allProducts.map(product => product.occasion), "Occasion");
+    }
+
+    function renderProducts(products) {
+      productGrid.innerHTML = "";
+
+      const productsToShow = products.slice(0, visibleCount);
+
+      productCount.textContent = `${products.length} product${products.length !== 1 ? "s" : ""} found`;
+
+      if (products.length === 0) {
+        emptyState.classList.remove("hidden");
+        loadMoreBtn.classList.add("hidden");
+        return;
+      }
+
+      emptyState.classList.add("hidden");
+
+      productsToShow.forEach((product) => {
+        const price = Number(product.price || 0);
+        const oldPrice = Number(product.oldPrice || 0);
+
+        const discount = oldPrice > price && price > 0
+          ? Math.round(((oldPrice - price) / oldPrice) * 100)
+          : 0;
+
+        const card = document.createElement("div");
+        card.className = "card rounded-[2rem] overflow-hidden bg-white border shadow-sm";
+        card.style.borderColor = "#ead9aa";
+
+        card.innerHTML = `
+          <div class="relative overflow-hidden bg-[#fff6dd]">
+            <img
+              src="${product.imageUrl || ""}"
+              alt="${product.title || "Product"}"
+              class="w-full h-44 md:h-60 object-cover transition duration-500 hover:scale-105"
+              onerror="this.src='https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=900&q=80'"
+            />
+
+            <div class="absolute top-3 left-3 flex flex-col gap-2">
+              ${product.isFeatured ? `
+                <span class="px-3 py-1 rounded-full bg-white text-[#111827] text-[10px] md:text-xs font-black shadow border border-[#ead9aa]">
+                  Featured
+                </span>
+              ` : ""}
+
+              ${discount > 0 ? `
+                <span class="px-3 py-1 rounded-full bg-[#111827] text-white text-[10px] md:text-xs font-black shadow">
+                  ${discount}% OFF
+                </span>
+              ` : ""}
+            </div>
+
+            ${product.isTrending ? `
+              <span class="absolute top-3 right-3 px-3 py-1 rounded-full bg-[#fff0b8] text-[#111827] text-[10px] md:text-xs font-black shadow border border-[#ead9aa]">
+                Trending
+              </span>
+            ` : ""}
+          </div>
+
+          <div class="p-4 md:p-5">
+            <div class="flex items-center justify-between gap-2">
+              <p class="text-[11px] md:text-xs font-black text-[#8a5a00] uppercase tracking-wide">
+                ${product.category || "Product"}
+              </p>
+
+              <p class="text-[11px] md:text-xs font-bold text-[#6b7280]">
+                ${product.type || ""}
+              </p>
+            </div>
+
+            <h3 class="brand-font text-lg md:text-2xl font-black text-[#111827] mt-2 line-clamp-2 min-h-[52px] md:min-h-[64px]">
+              ${product.title || "Untitled Product"}
+            </h3>
+
+            <div class="flex items-center gap-2 mt-3">
+              <span class="text-xl md:text-2xl font-black text-[#111827]">
+                ₹${formatPrice(price)}
+              </span>
+
+              ${oldPrice ? `
+                <span class="text-xs md:text-sm text-[#6b7280] line-through">
+                  ₹${formatPrice(oldPrice)}
+                </span>
+              ` : ""}
+            </div>
+
+            <div class="mt-3 flex flex-wrap gap-2">
+              <span class="text-[10px] md:text-xs px-3 py-1 rounded-full bg-[#fff6dd] text-[#111827] font-black border border-[#ead9aa]">
+                ${product.color || "Color"}
+              </span>
+
+              <span class="text-[10px] md:text-xs px-3 py-1 rounded-full bg-white text-[#111827] font-black border border-[#ead9aa]">
+                ${product.occasion || "Occasion"}
+              </span>
+            </div>
+
+            <div class="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-2">
+              <button
+                data-id="${product.id}"
+                class="quickViewBtn px-3 py-3 rounded-full bg-white text-[#111827] font-black text-xs md:text-sm border border-[#ead9aa] hover:bg-[#fff6dd] transition"
+              >
+                Quick View
+              </button>
+
+              <a
+                href="${createWhatsAppLink(product)}"
+                target="_blank"
+                class="px-3 py-3 rounded-full bg-[#111827] text-white font-black text-xs md:text-sm text-center hover:bg-black transition"
+              >
+                Buy Now
+              </a>
+            </div>
+          </div>
+        `;
+
+        productGrid.appendChild(card);
+      });
+
+      document.querySelectorAll(".quickViewBtn").forEach((button) => {
+        button.addEventListener("click", () => {
+          const product = allProducts.find(item => item.id === button.dataset.id);
+          openModal(product);
+        });
+      });
+
+      if (visibleCount < products.length) {
+        loadMoreBtn.classList.remove("hidden");
+      } else {
+        loadMoreBtn.classList.add("hidden");
+      }
+    }
+
+    function openModal(product) {
+      if (!product) return;
+
+      const price = Number(product.price || 0);
+      const oldPrice = Number(product.oldPrice || 0);
+
+      modalContent.innerHTML = `
+        <div class="bg-[#fff6dd]">
+          <img
+            src="${product.imageUrl || ""}"
+            alt="${product.title || "Product"}"
+            class="w-full h-full min-h-[360px] object-cover"
+            onerror="this.src='https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=900&q=80'"
+          />
+        </div>
+
+        <div class="p-6 md:p-8 bg-white">
+          <p class="text-sm font-black text-[#8a5a00] uppercase tracking-[0.25em]">
+            ${product.category || "Product"}
+          </p>
+
+          <h3 class="brand-font text-4xl font-black text-[#111827] mt-2">
+            ${product.title || "Untitled Product"}
+          </h3>
+
+          <div class="flex items-center gap-3 mt-4">
+            <span class="text-3xl font-black text-[#111827]">
+              ₹${formatPrice(price)}
+            </span>
+
+            ${oldPrice ? `
+              <span class="text-lg text-[#6b7280] line-through">
+                ₹${formatPrice(oldPrice)}
+              </span>
+            ` : ""}
+          </div>
+
+          <p class="text-[#374151] leading-7 mt-5">
+            ${product.description || "Premium product from Noori Bangles collection."}
+          </p>
+
+          <div class="grid grid-cols-2 gap-3 mt-6 text-sm">
+            <div class="bg-[#fffaf0] rounded-2xl p-4 border border-[#ead9aa]">
+              <p class="text-[#6b7280] font-bold">Type</p>
+              <p class="font-black text-[#111827]">${product.type || "Not mentioned"}</p>
+            </div>
+
+            <div class="bg-[#fffaf0] rounded-2xl p-4 border border-[#ead9aa]">
+              <p class="text-[#6b7280] font-bold">Color</p>
+              <p class="font-black text-[#111827]">${product.color || "Not mentioned"}</p>
+            </div>
+
+            <div class="bg-[#fffaf0] rounded-2xl p-4 border border-[#ead9aa]">
+              <p class="text-[#6b7280] font-bold">Material</p>
+              <p class="font-black text-[#111827]">${product.material || "Not mentioned"}</p>
+            </div>
+
+            <div class="bg-[#fffaf0] rounded-2xl p-4 border border-[#ead9aa]">
+              <p class="text-[#6b7280] font-bold">Stock</p>
+              <p class="font-black text-[#111827]">${product.stockStatus || "Not mentioned"}</p>
+            </div>
+          </div>
+
+          <div class="mt-7 grid grid-cols-2 gap-3">
+            <a
+              href="tel:9951895105"
+              class="py-4 rounded-full bg-white text-[#111827] text-center font-black border border-[#ead9aa]"
+            >
+              Call
+            </a>
+
+            <a
+              href="${createWhatsAppLink(product)}"
+              target="_blank"
+              class="py-4 rounded-full bg-[#111827] text-white text-center font-black"
+            >
+              Buy on WhatsApp
+            </a>
+          </div>
+        </div>
+      `;
+
+      productModal.classList.remove("hidden");
+      document.body.classList.add("overflow-hidden");
+    }
+
+    function closeModal() {
+      productModal.classList.add("hidden");
+      document.body.classList.remove("overflow-hidden");
+    }
+
+    closeModalBtn.addEventListener("click", closeModal);
+
+    productModal.addEventListener("click", (event) => {
+      if (event.target === productModal) {
+        closeModal();
+      }
+    });
+
+    function applyFilters() {
+      const searchValue = searchInput.value.toLowerCase().trim();
+      const categoryValue = categoryFilter.value;
+      const typeValue = typeFilter.value;
+      const occasionValue = occasionFilter.value;
+      const priceValue = priceFilter.value;
+      const sortValue = sortFilter.value;
+
+      filteredProducts = [...allProducts];
+
+      if (searchValue) {
+        filteredProducts = filteredProducts.filter((product) => {
+          const searchableText = `
+            ${product.title}
+            ${product.category}
+            ${product.type}
+            ${product.price}
+            ${product.oldPrice}
+            ${product.color}
+            ${product.material}
+            ${product.occasion}
+            ${product.stockStatus}
+            ${product.description}
+            ${(product.tags || []).join(" ")}
+          `.toLowerCase();
+
+          return searchableText.includes(searchValue);
+        });
+      }
+
+      if (categoryValue !== "all") {
+        filteredProducts = filteredProducts.filter(product => product.category === categoryValue);
+      }
+
+      if (typeValue !== "all") {
+        filteredProducts = filteredProducts.filter(product => product.type === typeValue);
+      }
+
+      if (occasionValue !== "all") {
+        filteredProducts = filteredProducts.filter(product => product.occasion === occasionValue);
+      }
+
+      if (priceValue !== "all") {
+        const [min, max] = priceValue.split("-").map(Number);
+
+        filteredProducts = filteredProducts.filter(product => {
+          const price = Number(product.price || 0);
+          return price >= min && price <= max;
+        });
+      }
+
+      if (sortValue === "priority") {
+        filteredProducts.sort((a, b) => {
+          const featuredSort = Number(Boolean(b.isFeatured)) - Number(Boolean(a.isFeatured));
+
+          if (featuredSort !== 0) {
+            return featuredSort;
+          }
+
+          const priorityA = typeof a.priority === "number" ? a.priority : 999;
+          const priorityB = typeof b.priority === "number" ? b.priority : 999;
+
+          return priorityA - priorityB;
+        });
+      }
+
+      if (sortValue === "newest") {
+        filteredProducts.sort((a, b) => getDateValue(b.createdAt) - getDateValue(a.createdAt));
+      }
+
+      if (sortValue === "low-high") {
+        filteredProducts.sort((a, b) => Number(a.price || 0) - Number(b.price || 0));
+      }
+
+      if (sortValue === "high-low") {
+        filteredProducts.sort((a, b) => Number(b.price || 0) - Number(a.price || 0));
+      }
+
+      visibleCount = PAGE_SIZE;
+      renderProducts(filteredProducts);
+    }
+
+    async function loadProductsFromFirebase() {
+      try {
+        const snapshot = await getDocs(collection(db, "products"));
+
+        allProducts = snapshot.docs.map((document) => ({
+          id: document.id,
+          ...document.data()
+        }));
+
+        allProducts.sort((a, b) => {
+          const priorityA = typeof a.priority === "number" ? a.priority : 999;
+          const priorityB = typeof b.priority === "number" ? b.priority : 999;
+
+          return priorityA - priorityB;
+        });
+
+        setupFilterOptions();
+        applyFilters();
+
+        console.log("Firebase products loaded:", allProducts);
+
+      } catch (error) {
+        console.error("Firebase product loading error:", error);
+
+        allProducts = [];
+        filteredProducts = [];
+
+        productCount.textContent = "0 products found";
+        emptyState.classList.remove("hidden");
+        loadMoreBtn.classList.add("hidden");
+
+        alert("Products not loading. Check Firestore rules and Firebase config.");
+      }
+    }
+
+    [
+      searchInput,
+      categoryFilter,
+      typeFilter,
+      occasionFilter,
+      priceFilter,
+      sortFilter
+    ].forEach((input) => {
+      input.addEventListener("input", applyFilters);
+      input.addEventListener("change", applyFilters);
+    });
+
+    clearFiltersBtn.addEventListener("click", () => {
+      searchInput.value = "";
+      categoryFilter.value = "all";
+      typeFilter.value = "all";
+      occasionFilter.value = "all";
+      priceFilter.value = "all";
+      sortFilter.value = "priority";
+
+      applyFilters();
+    });
+
+    loadMoreBtn.addEventListener("click", () => {
+      visibleCount += PAGE_SIZE;
+      renderProducts(filteredProducts);
+    });
+
+    loadProductsFromFirebase();
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Services | Noori Bangles</title>
+
+  <meta
+    name="description"
+    content="Noori Bangles services include bangles, jewellery, cosmetics, lipsticks, nail polish, hair accessories, girls accessories and WhatsApp ordering."
+  />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Inter:wght@400;500;600;700;800;900&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    :root {
+      --bg-main: #fffaf0;
+      --bg-white: #ffffff;
+      --bg-cream: #fff8e8;
+      --gold-soft: #fff0b8;
+      --gold: #d4a017;
+      --gold-dark: #8a5a00;
+      --text-main: #111827;
+      --text-body: #374151;
+      --text-muted: #6b7280;
+      --border: #ead9aa;
+      --dark: #111827;
+      --green: #16a34a;
+    }
+
+    * {
+      box-sizing: border-box;
+      font-family: "Inter", sans-serif;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg-main);
+      color: var(--text-main);
+    }
+
+    .brand-font {
+      font-family: "Playfair Display", serif;
+    }
+
+    .section-label {
+      color: var(--gold-dark);
+      font-weight: 900;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      font-size: 0.78rem;
+    }
+
+    .section-title {
+      color: var(--text-main);
+      font-weight: 900;
+      line-height: 1.05;
+    }
+
+    .section-text {
+      color: var(--text-body);
+      line-height: 1.8;
+    }
+
+    .card {
+      background: var(--bg-white);
+      border: 1px solid var(--border);
+      box-shadow: 0 18px 45px rgba(17, 24, 39, 0.08);
+      transition: 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-7px);
+      box-shadow: 0 28px 70px rgba(138, 90, 0, 0.15);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 999px;
+      font-weight: 900;
+      transition: 0.25s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-dark {
+      background: var(--dark);
+      color: #ffffff;
+    }
+
+    .btn-white {
+      background: #ffffff;
+      color: var(--text-main);
+      border: 1px solid var(--border);
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, #fff1a8, #f7d77a, #d4a017);
+      color: var(--text-main);
+      border: 1px solid var(--gold);
+    }
+
+    .nav-link {
+      color: var(--text-main);
+      font-weight: 800;
+      position: relative;
+    }
+
+    .nav-link:hover {
+      color: var(--gold-dark);
+    }
+
+    .nav-link::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -8px;
+      width: 0;
+      height: 2px;
+      background: var(--gold);
+      transition: 0.3s;
+    }
+
+    .nav-link:hover::after {
+      width: 100%;
+    }
+
+    .image-hover {
+      overflow: hidden;
+    }
+
+    .image-hover img {
+      transition: transform 0.6s ease;
+    }
+
+    .image-hover:hover img {
+      transform: scale(1.07);
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-xl border-b" style="border-color: var(--border);">
+    <div class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
+
+      <a href="index.html" class="flex items-center gap-3">
+        <div
+          class="w-14 h-14 rounded-full flex items-center justify-center"
+          style="background: linear-gradient(135deg,#fff1a8,#d4a017,#8a5a00);"
+        >
+          <div class="w-11 h-11 rounded-full bg-white flex items-center justify-center">
+            <span class="brand-font text-xl font-black text-[#111827]">NB</span>
+          </div>
+        </div>
+
+        <div>
+          <h1 class="brand-font text-2xl font-black leading-none">
+            Noori Bangles
+          </h1>
+          <p class="text-[11px] font-black tracking-[0.2em] uppercase text-[#374151]">
+            Ladies Emporium
+          </p>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-8 text-sm">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="products.html" class="nav-link">Products</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="hidden md:flex items-center gap-3">
+        <a href="tel:9951895105" class="btn btn-white px-5 py-3">
+          Call
+        </a>
+
+        <a href="https://wa.me/919951895105" target="_blank" class="btn btn-dark px-5 py-3">
+          WhatsApp
+        </a>
+      </div>
+
+      <button
+        id="menuBtn"
+        class="lg:hidden w-11 h-11 rounded-full font-black"
+        style="background: var(--bg-cream); color: var(--text-main); border: 1px solid var(--border);"
+      >
+        ☰
+      </button>
+    </div>
+
+    <div id="mobileMenu" class="hidden lg:hidden bg-white border-t px-4 pb-5" style="border-color: var(--border);">
+      <div class="grid gap-4 pt-4 font-black">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="products.html">Products</a>
+        <a href="contact.html">Contact</a>
+
+        <div class="grid grid-cols-2 gap-3 pt-2">
+          <a href="tel:9951895105" class="btn btn-white py-3">Call</a>
+          <a href="https://wa.me/919951895105" target="_blank" class="btn btn-dark py-3">WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="py-16 md:py-24 bg-white border-b" style="border-color: var(--border);">
+    <div class="max-w-7xl mx-auto px-4 grid lg:grid-cols-2 gap-12 items-center">
+
+      <div>
+        <p class="section-label">Our Services</p>
+
+        <h2 class="brand-font text-5xl md:text-7xl section-title mt-3">
+          Everything for Ladies Shopping
+        </h2>
+
+        <p class="section-text mt-6 max-w-xl">
+          Noori Bangles provides a premium shopping experience for bangles, jewellery,
+          cosmetics, lipsticks, nail polish, hair accessories, girls accessories and other
+          ladies fashion essentials.
+        </p>
+
+        <div class="mt-8 flex flex-wrap gap-4">
+          <a href="products.html" class="btn btn-gold px-8 py-4">
+            View Products
+          </a>
+
+          <a href="https://wa.me/919951895105" target="_blank" class="btn btn-dark px-8 py-4">
+            Order on WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-2 gap-4">
+        <div class="card rounded-[2rem] p-3 image-hover">
+          <img
+            src="https://images.unsplash.com/photo-1601121141461-9d6647bca1ed?auto=format&fit=crop&w=900&q=80"
+            alt="Bangles"
+            class="w-full h-[360px] object-cover rounded-[1.5rem]"
+          />
+        </div>
+
+        <div class="space-y-4 pt-10">
+          <div class="card rounded-[2rem] p-3 image-hover">
+            <img
+              src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=900&q=80"
+              alt="Cosmetics"
+              class="w-full h-[230px] object-cover rounded-[1.5rem]"
+            />
+          </div>
+
+          <div class="card rounded-[2rem] p-6">
+            <h3 class="brand-font text-3xl font-black">
+              Premium
+            </h3>
+            <p class="section-text text-sm mt-2">
+              Beauty • Bangles • Jewellery
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Main Services -->
+  <section class="py-20">
+    <div class="max-w-7xl mx-auto px-4">
+
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <p class="section-label">What We Provide</p>
+
+        <h2 class="brand-font text-4xl md:text-5xl section-title mt-3">
+          Our Premium Services
+        </h2>
+
+        <p class="section-text mt-4">
+          Customers can explore products online, check product details, and contact the store
+          directly through WhatsApp.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6">
+
+        <div class="card rounded-[2rem] overflow-hidden">
+          <img
+            src="https://images.unsplash.com/photo-1601121141461-9d6647bca1ed?auto=format&fit=crop&w=800&q=80"
+            alt="Bangles Collection"
+            class="w-full h-48 object-cover"
+          />
+
+          <div class="p-6">
+            <div class="w-14 h-14 rounded-2xl flex items-center justify-center font-black mb-5"
+                 style="background: var(--gold-soft);">
+              01
+            </div>
+
+            <h3 class="brand-font text-3xl font-black">
+              Bangles Collection
+            </h3>
+
+            <p class="section-text text-sm mt-3">
+              Bridal bangles, daily wear bangles, party wear bangles, traditional sets and
+              colorful ladies bangles.
+            </p>
+
+            <a href="products.html" class="btn btn-white px-5 py-3 mt-5">
+              View Bangles
+            </a>
+          </div>
+        </div>
+
+        <div class="card rounded-[2rem] overflow-hidden">
+          <img
+            src="https://images.unsplash.com/photo-1599643477877-530eb83abc8e?auto=format&fit=crop&w=800&q=80"
+            alt="Jewellery Collection"
+            class="w-full h-48 object-cover"
+          />
+
+          <div class="p-6">
+            <div class="w-14 h-14 rounded-2xl flex items-center justify-center font-black mb-5"
+                 style="background: var(--gold-soft);">
+              02
+            </div>
+
+            <h3 class="brand-font text-3xl font-black">
+              Jewellery Items
+            </h3>
+
+            <p class="section-text text-sm mt-3">
+              Earrings, necklaces, rings, chains, fashion jewellery sets and occasion wear
+              jewellery collections.
+            </p>
+
+            <a href="products.html" class="btn btn-white px-5 py-3 mt-5">
+              View Jewellery
+            </a>
+          </div>
+        </div>
+
+        <div class="card rounded-[2rem] overflow-hidden">
+          <img
+            src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=800&q=80"
+            alt="Cosmetics Collection"
+            class="w-full h-48 object-cover"
+          />
+
+          <div class="p-6">
+            <div class="w-14 h-14 rounded-2xl flex items-center justify-center font-black mb-5"
+                 style="background: var(--gold-soft);">
+              03
+            </div>
+
+            <h3 class="brand-font text-3xl font-black">
+              Cosmetics
+            </h3>
+
+            <p class="section-text text-sm mt-3">
+              Lipsticks, nail polish, makeup items, beauty products and daily use cosmetic
+              essentials.
+            </p>
+
+            <a href="products.html" class="btn btn-white px-5 py-3 mt-5">
+              View Cosmetics
+            </a>
+          </div>
+        </div>
+
+        <div class="card rounded-[2rem] overflow-hidden">
+          <img
+            src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=800&q=80"
+            alt="Hair Accessories"
+            class="w-full h-48 object-cover"
+          />
+
+          <div class="p-6">
+            <div class="w-14 h-14 rounded-2xl flex items-center justify-center font-black mb-5"
+                 style="background: var(--gold-soft);">
+              04
+            </div>
+
+            <h3 class="brand-font text-3xl font-black">
+              Hair Accessories
+            </h3>
+
+            <p class="section-text text-sm mt-3">
+              Hair clips, bands, pins, fancy hair items, girls accessories and styling products.
+            </p>
+
+            <a href="products.html" class="btn btn-white px-5 py-3 mt-5">
+              View Accessories
+            </a>
+          </div>
+        </div>
+
+        <div class="card rounded-[2rem] overflow-hidden">
+          <img
+            src="https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&fit=crop&w=800&q=80"
+            alt="Beauty Products"
+            class="w-full h-48 object-cover"
+          />
+
+          <div class="p-6">
+            <div class="w-14 h-14 rounded-2xl flex items-center justify-center font-black mb-5"
+                 style="background: var(--gold-soft);">
+              05
+            </div>
+
+            <h3 class="brand-font text-3xl font-black">
+              Beauty Products
+            </h3>
+
+            <p class="section-text text-sm mt-3">
+              Beauty care products suitable for regular use, gifting, college wear, office wear
+              and functions.
+            </p>
+
+            <a href="products.html" class="btn btn-white px-5 py-3 mt-5">
+              View Beauty
+            </a>
+          </div>
+        </div>
+
+        <div class="card rounded-[2rem] overflow-hidden">
+          <img
+            src="https://images.unsplash.com/photo-1607083206968-13611e3d76db?auto=format&fit=crop&w=800&q=80"
+            alt="WhatsApp Ordering"
+            class="w-full h-48 object-cover"
+          />
+
+          <div class="p-6">
+            <div class="w-14 h-14 rounded-2xl flex items-center justify-center font-black mb-5"
+                 style="background: var(--gold-soft);">
+              06
+            </div>
+
+            <h3 class="brand-font text-3xl font-black">
+              WhatsApp Ordering
+            </h3>
+
+            <p class="section-text text-sm mt-3">
+              Customers can select any product and send the product details directly to WhatsApp
+              for quick enquiry.
+            </p>
+
+            <a href="https://wa.me/919951895105" target="_blank" class="btn btn-dark px-5 py-3 mt-5">
+              WhatsApp Now
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section class="py-20 bg-white border-y" style="border-color: var(--border);">
+    <div class="max-w-7xl mx-auto px-4">
+
+      <div class="text-center max-w-3xl mx-auto mb-12">
+        <p class="section-label">How It Works</p>
+
+        <h2 class="brand-font text-4xl md:text-5xl section-title mt-3">
+          Simple Product Enquiry Process
+        </h2>
+
+        <p class="section-text mt-4">
+          The customer journey is simple and fast.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6">
+
+        <div class="card rounded-[2rem] p-6 text-center">
+          <div class="w-16 h-16 mx-auto rounded-full flex items-center justify-center font-black text-xl mb-5"
+               style="background: var(--gold-soft);">
+            1
+          </div>
+
+          <h3 class="font-black text-lg">
+            Browse Products
+          </h3>
+
+          <p class="section-text text-sm mt-2">
+            Customer views products from website.
+          </p>
+        </div>
+
+        <div class="card rounded-[2rem] p-6 text-center">
+          <div class="w-16 h-16 mx-auto rounded-full flex items-center justify-center font-black text-xl mb-5"
+               style="background: var(--gold-soft);">
+            2
+          </div>
+
+          <h3 class="font-black text-lg">
+            Check Details
+          </h3>
+
+          <p class="section-text text-sm mt-2">
+            Customer checks price, type, color and stock.
+          </p>
+        </div>
+
+        <div class="card rounded-[2rem] p-6 text-center">
+          <div class="w-16 h-16 mx-auto rounded-full flex items-center justify-center font-black text-xl mb-5"
+               style="background: var(--gold-soft);">
+            3
+          </div>
+
+          <h3 class="font-black text-lg">
+            Send WhatsApp
+          </h3>
+
+          <p class="section-text text-sm mt-2">
+            Product enquiry is sent directly to WhatsApp.
+          </p>
+        </div>
+
+        <div class="card rounded-[2rem] p-6 text-center">
+          <div class="w-16 h-16 mx-auto rounded-full flex items-center justify-center font-black text-xl mb-5"
+               style="background: var(--gold-soft);">
+            4
+          </div>
+
+          <h3 class="font-black text-lg">
+            Confirm Purchase
+          </h3>
+
+          <p class="section-text text-sm mt-2">
+            Store confirms availability and purchase details.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Why Our Services -->
+  <section class="py-20">
+    <div class="max-w-7xl mx-auto px-4 grid lg:grid-cols-2 gap-12 items-center">
+
+      <div class="card rounded-[2.5rem] p-4 image-hover">
+        <img
+          src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=1200&q=80"
+          alt="Premium Jewellery"
+          class="w-full h-[440px] object-cover rounded-[2rem]"
+        />
+      </div>
+
+      <div>
+        <p class="section-label">Service Quality</p>
+
+        <h2 class="brand-font text-4xl md:text-5xl section-title mt-3">
+          Professional Shopping Support for Every Customer
+        </h2>
+
+        <p class="section-text text-lg mt-6">
+          Noori Bangles helps customers explore products clearly and contact the store easily.
+          Product cards show useful details like category, price, old price, color, material,
+          occasion and stock status.
+        </p>
+
+        <div class="mt-8 grid grid-cols-2 gap-4">
+
+          <div class="card rounded-[2rem] p-5">
+            <h3 class="brand-font text-3xl font-black">
+              Clear
+            </h3>
+            <p class="section-text text-sm mt-2">
+              Easy product information.
+            </p>
+          </div>
+
+          <div class="card rounded-[2rem] p-5">
+            <h3 class="brand-font text-3xl font-black">
+              Fast
+            </h3>
+            <p class="section-text text-sm mt-2">
+              Direct WhatsApp enquiry.
+            </p>
+          </div>
+
+          <div class="card rounded-[2rem] p-5">
+            <h3 class="brand-font text-3xl font-black">
+              Premium
+            </h3>
+            <p class="section-text text-sm mt-2">
+              Professional design and display.
+            </p>
+          </div>
+
+          <div class="card rounded-[2rem] p-5">
+            <h3 class="brand-font text-3xl font-black">
+              Useful
+            </h3>
+            <p class="section-text text-sm mt-2">
+              Filters and search support.
+            </p>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="py-20 bg-white border-y" style="border-color: var(--border);">
+    <div class="max-w-7xl mx-auto px-4">
+      <div class="relative overflow-hidden rounded-[2.5rem] bg-[#111827] text-white p-8 md:p-14 text-center shadow-xl">
+
+        <div
+          class="absolute -top-20 -left-20 w-72 h-72 rounded-full blur-3xl opacity-20"
+          style="background: var(--gold);"
+        ></div>
+
+        <div class="relative">
+          <p class="text-sm font-black uppercase tracking-[0.25em] text-white/70">
+            Ready to Shop?
+          </p>
+
+          <h2 class="brand-font text-4xl md:text-5xl font-black mt-3 text-white">
+            Explore the Latest Noori Collection
+          </h2>
+
+          <p class="text-white/75 max-w-2xl mx-auto mt-5 leading-7">
+            Browse products online and contact Noori Bangles directly through WhatsApp.
+          </p>
+
+          <div class="mt-8 flex justify-center flex-wrap gap-4">
+            <a href="products.html" class="btn btn-white px-8 py-4">
+              View Products
+            </a>
+
+            <a href="https://wa.me/919951895105" target="_blank" class="btn btn-gold px-8 py-4">
+              WhatsApp Now
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-white border-t" style="border-color: var(--border);">
+    <div class="max-w-7xl mx-auto px-4 py-12 grid grid-cols-2 lg:grid-cols-4 gap-8">
+
+      <div class="col-span-2">
+        <h2 class="brand-font text-3xl font-black">
+          Noori Bangles
+        </h2>
+
+        <p class="section-text mt-4 max-w-md">
+          Premium ladies emporium for bangles, jewellery, cosmetics, lipsticks,
+          nail polish, hair accessories and girls fashion items.
+        </p>
+      </div>
+
+      <div>
+        <h3 class="font-black mb-4">Pages</h3>
+        <div class="grid gap-3 text-sm font-semibold text-[#374151]">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="services.html">Services</a>
+          <a href="products.html">Products</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+
+      <div>
+        <h3 class="font-black mb-4">Contact</h3>
+        <div class="grid gap-3 text-sm font-semibold text-[#374151]">
+          <a href="tel:9951895105">99518 95105</a>
+          <a href="https://wa.me/919951895105" target="_blank">WhatsApp Order</a>
+        </div>
+      </div>
+
+    </div>
+     <div class="border-t" style="border-color: var(--border);">
+      <div class="max-w-7xl mx-auto px-4 py-5 flex flex-col md:flex-row items-center justify-between gap-3 text-sm font-semibold muted-text">
+        <p>© 2026 Noori Bangles. All rights reserved.</p>
+        <p>Premium ladies shopping experience.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Mobile Buttons -->
+  <div class="fixed bottom-4 left-4 right-4 z-50 md:hidden grid grid-cols-2 gap-3">
+    <a href="tel:9951895105" class="btn btn-white py-4 shadow-xl">
+      Call Now
+    </a>
+
+    <a href="https://wa.me/919951895105" target="_blank" class="btn btn-dark py-4 shadow-xl">
+      WhatsApp
+    </a>
+  </div>
+
+  <script>
+    const menuBtn = document.getElementById("menuBtn");
+    const mobileMenu = document.getElementById("mobileMenu");
+
+    menuBtn.addEventListener("click", () => {
+      mobileMenu.classList.toggle("hidden");
+    });
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Contact | Noori Bangles</title>
+
+  <meta
+    name="description"
+    content="Contact Noori Bangles for bangles, jewellery, cosmetics, lipsticks, nail polish, hair accessories and ladies fashion products."
+  />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Inter:wght@400;500;600;700;800;900&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    :root {
+      --bg-main: #fffaf0;
+      --bg-white: #ffffff;
+      --bg-cream: #fff8e8;
+      --gold-soft: #fff0b8;
+      --gold: #d4a017;
+      --gold-dark: #8a5a00;
+      --text-main: #111827;
+      --text-body: #374151;
+      --text-muted: #6b7280;
+      --border: #ead9aa;
+      --dark: #111827;
+      --green: #16a34a;
+    }
+
+    * {
+      box-sizing: border-box;
+      font-family: "Inter", sans-serif;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg-main);
+      color: var(--text-main);
+    }
+
+    .brand-font {
+      font-family: "Playfair Display", serif;
+    }
+
+    .section-label {
+      color: var(--gold-dark);
+      font-weight: 900;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      font-size: 0.78rem;
+    }
+
+    .section-title {
+      color: var(--text-main);
+      font-weight: 900;
+      line-height: 1.05;
+    }
+
+    .section-text {
+      color: var(--text-body);
+      line-height: 1.8;
+    }
+
+    .card {
+      background: var(--bg-white);
+      border: 1px solid var(--border);
+      box-shadow: 0 18px 45px rgba(17, 24, 39, 0.08);
+      transition: 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-7px);
+      box-shadow: 0 28px 70px rgba(138, 90, 0, 0.15);
+    }
+
+    .form-control {
+      width: 100%;
+      background: #ffffff;
+      color: var(--text-main);
+      border: 1px solid var(--border);
+      outline: none;
+      border-radius: 18px;
+      padding: 14px 16px;
+      font-weight: 700;
+    }
+
+    .form-control::placeholder {
+      color: var(--text-muted);
+    }
+
+    .form-control:focus {
+      border-color: var(--gold);
+      box-shadow: 0 0 0 3px rgba(212, 160, 23, 0.18);
+    }
+
+    label {
+      display: block;
+      color: var(--text-main);
+      font-size: 13px;
+      font-weight: 900;
+      margin-bottom: 8px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 999px;
+      font-weight: 900;
+      transition: 0.25s ease;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-dark {
+      background: var(--dark);
+      color: #ffffff;
+    }
+
+    .btn-white {
+      background: #ffffff;
+      color: var(--text-main);
+      border: 1px solid var(--border);
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, #fff1a8, #f7d77a, #d4a017);
+      color: var(--text-main);
+      border: 1px solid var(--gold);
+    }
+
+    .btn-green {
+      background: var(--green);
+      color: #ffffff;
+    }
+
+    .nav-link {
+      color: var(--text-main);
+      font-weight: 800;
+      position: relative;
+    }
+
+    .nav-link:hover {
+      color: var(--gold-dark);
+    }
+
+    .nav-link::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -8px;
+      width: 0;
+      height: 2px;
+      background: var(--gold);
+      transition: 0.3s;
+    }
+
+    .nav-link:hover::after {
+      width: 100%;
+    }
+
+    .image-hover {
+      overflow: hidden;
+    }
+
+    .image-hover img {
+      transition: transform 0.6s ease;
+    }
+
+    .image-hover:hover img {
+      transform: scale(1.07);
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-xl border-b" style="border-color: var(--border);">
+    <div class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
+
+      <a href="index.html" class="flex items-center gap-3">
+        <div
+          class="w-14 h-14 rounded-full flex items-center justify-center"
+          style="background: linear-gradient(135deg,#fff1a8,#d4a017,#8a5a00);"
+        >
+          <div class="w-11 h-11 rounded-full bg-white flex items-center justify-center">
+            <span class="brand-font text-xl font-black text-[#111827]">NB</span>
+          </div>
+        </div>
+
+        <div>
+          <h1 class="brand-font text-2xl font-black leading-none">
+            Noori Bangles
+          </h1>
+          <p class="text-[11px] font-black tracking-[0.2em] uppercase text-[#374151]">
+            Ladies Emporium
+          </p>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-8 text-sm">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="products.html" class="nav-link">Products</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="hidden md:flex items-center gap-3">
+        <a href="tel:9951895105" class="btn btn-white px-5 py-3">
+          Call
+        </a>
+
+        <a href="https://wa.me/919951895105" target="_blank" class="btn btn-dark px-5 py-3">
+          WhatsApp
+        </a>
+      </div>
+
+      <button
+        id="menuBtn"
+        class="lg:hidden w-11 h-11 rounded-full font-black"
+        style="background: var(--bg-cream); color: var(--text-main); border: 1px solid var(--border);"
+      >
+        ☰
+      </button>
+    </div>
+
+    <div id="mobileMenu" class="hidden lg:hidden bg-white border-t px-4 pb-5" style="border-color: var(--border);">
+      <div class="grid gap-4 pt-4 font-black">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="products.html">Products</a>
+        <a href="contact.html">Contact</a>
+
+        <div class="grid grid-cols-2 gap-3 pt-2">
+          <a href="tel:9951895105" class="btn btn-white py-3">Call</a>
+          <a href="https://wa.me/919951895105" target="_blank" class="btn btn-dark py-3">WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="py-16 md:py-24 bg-white border-b" style="border-color: var(--border);">
+    <div class="max-w-7xl mx-auto px-4 grid lg:grid-cols-2 gap-12 items-center">
+
+      <div>
+        <p class="section-label">Contact Us</p>
+
+        <h2 class="brand-font text-5xl md:text-7xl section-title mt-3">
+          Get in Touch with Noori Bangles
+        </h2>
+
+        <p class="section-text mt-6 max-w-xl">
+          Contact Noori Bangles for product availability, prices, new collections,
+          order enquiries and ladies fashion product details.
+        </p>
+
+        <div class="mt-8 flex flex-wrap gap-4">
+          <a href="tel:9951895105" class="btn btn-gold px-8 py-4">
+            Call Now
+          </a>
+
+          <a href="https://wa.me/919951895105" target="_blank" class="btn btn-dark px-8 py-4">
+            WhatsApp Now
+          </a>
+        </div>
+      </div>
+
+      <div class="card rounded-[2.5rem] p-4 image-hover">
+        <img
+          src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=1200&q=80"
+          alt="Noori Bangles Contact"
+          class="w-full h-[430px] object-cover rounded-[2rem]"
+        />
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contact Details + Form -->
+  <section class="py-20">
+    <div class="max-w-7xl mx-auto px-4 grid lg:grid-cols-12 gap-8">
+
+      <!-- Contact Details -->
+      <div class="lg:col-span-5 space-y-5">
+
+        <div class="card rounded-[2rem] p-6">
+          <p class="section-label">Store Contact</p>
+
+          <h2 class="brand-font text-4xl font-black mt-2">
+            Contact Information
+          </h2>
+
+          <p class="section-text mt-4">
+            Customers can call or send a WhatsApp message for product enquiry and order confirmation.
+          </p>
+        </div>
+
+        <div class="card rounded-[2rem] p-6 flex gap-4 items-start">
+          <div
+            class="w-14 h-14 rounded-2xl flex items-center justify-center font-black shrink-0"
+            style="background: var(--gold-soft);"
+          >
+            ☎
+          </div>
+
+          <div>
+            <h3 class="font-black text-xl">Phone Number</h3>
+            <p class="section-text mt-1">Call directly for quick enquiry.</p>
+            <a href="tel:9951895105" class="font-black text-[#111827] mt-2 inline-block">
+              99518 95105
+            </a>
+          </div>
+        </div>
+
+        <div class="card rounded-[2rem] p-6 flex gap-4 items-start">
+          <div
+            class="w-14 h-14 rounded-2xl flex items-center justify-center font-black shrink-0"
+            style="background: var(--gold-soft);"
+          >
+            WA
+          </div>
+
+          <div>
+            <h3 class="font-black text-xl">WhatsApp</h3>
+            <p class="section-text mt-1">Send product enquiry directly on WhatsApp.</p>
+            <a href="https://wa.me/919951895105" target="_blank" class="font-black text-[#111827] mt-2 inline-block">
+              Chat on WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <div class="card rounded-[2rem] p-6 flex gap-4 items-start">
+          <div
+            class="w-14 h-14 rounded-2xl flex items-center justify-center font-black shrink-0"
+            style="background: var(--gold-soft);"
+          >
+            ⏰
+          </div>
+
+          <div>
+            <h3 class="font-black text-xl">Store Timing</h3>
+            <p class="section-text mt-1">
+              Contact for product availability, latest collection and order details.
+            </p>
+            <p class="font-black text-[#111827] mt-2">
+              10:00 AM - 9:00 PM
+            </p>
+          </div>
+        </div>
+
+        <div class="card rounded-[2rem] p-6 flex gap-4 items-start">
+          <div
+            class="w-14 h-14 rounded-2xl flex items-center justify-center font-black shrink-0"
+            style="background: var(--gold-soft);"
+          >
+            🛍️
+          </div>
+
+          <div>
+            <h3 class="font-black text-xl">Products</h3>
+            <p class="section-text mt-1">
+              Bangles, jewellery, cosmetics, lipsticks, nail polish, hair accessories and girls items.
+            </p>
+            <a href="products.html" class="font-black text-[#111827] mt-2 inline-block">
+              View Products
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Contact Form -->
+      <div class="lg:col-span-7">
+        <div class="card rounded-[2.5rem] p-5 md:p-8">
+
+          <div class="mb-7">
+            <p class="section-label">Send Enquiry</p>
+
+            <h2 class="brand-font text-4xl md:text-5xl section-title mt-2">
+              Enquiry Form
+            </h2>
+
+            <p class="section-text mt-4">
+              Fill the form and click send. Your message will open directly in WhatsApp.
+            </p>
+          </div>
+
+          <form id="contactForm" class="grid grid-cols-2 gap-4">
+
+            <div class="col-span-2 md:col-span-1">
+              <label>Your Name *</label>
+              <input
+                id="nameInput"
+                type="text"
+                class="form-control"
+                placeholder="Enter your name"
+                required
+              />
+            </div>
+
+            <div class="col-span-2 md:col-span-1">
+              <label>Phone Number *</label>
+              <input
+                id="phoneInput"
+                type="tel"
+                class="form-control"
+                placeholder="Enter phone number"
+                required
+              />
+            </div>
+
+            <div class="col-span-2 md:col-span-1">
+              <label>Product Interest</label>
+              <select id="interestInput" class="form-control">
+                <option value="Bangles">Bangles</option>
+                <option value="Jewellery">Jewellery</option>
+                <option value="Cosmetics">Cosmetics</option>
+                <option value="Lipsticks">Lipsticks</option>
+                <option value="Nail Polish">Nail Polish</option>
+                <option value="Hair Accessories">Hair Accessories</option>
+                <option value="Girls Accessories">Girls Accessories</option>
+                <option value="Other Ladies Items">Other Ladies Items</option>
+              </select>
+            </div>
+
+            <div class="col-span-2 md:col-span-1">
+              <label>Purpose</label>
+              <select id="purposeInput" class="form-control">
+                <option value="Product enquiry">Product enquiry</option>
+                <option value="Price enquiry">Price enquiry</option>
+                <option value="New collection enquiry">New collection enquiry</option>
+                <option value="Order enquiry">Order enquiry</option>
+                <option value="Bulk purchase enquiry">Bulk purchase enquiry</option>
+              </select>
+            </div>
+
+            <div class="col-span-2">
+              <label>Message</label>
+              <textarea
+                id="messageInput"
+                class="form-control min-h-[150px]"
+                placeholder="Write your message..."
+              ></textarea>
+            </div>
+
+            <div class="col-span-2">
+              <button type="submit" class="btn btn-dark w-full py-4">
+                Send Message on WhatsApp
+              </button>
+            </div>
+
+          </form>
+
+          <p class="text-sm font-bold text-[#6b7280] mt-5 text-center">
+            This form does not store data. It opens your enquiry directly in WhatsApp.
+          </p>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Quick Contact CTA -->
+  <section class="py-20 bg-white border-y" style="border-color: var(--border);">
+    <div class="max-w-7xl mx-auto px-4">
+
+      <div class="grid lg:grid-cols-3 gap-5">
+
+        <a href="tel:9951895105" class="card rounded-[2rem] p-6">
+          <div
+            class="w-16 h-16 rounded-2xl flex items-center justify-center font-black text-xl mb-5"
+            style="background: var(--gold-soft);"
+          >
+            ☎
+          </div>
+
+          <h3 class="brand-font text-3xl font-black">
+            Call Store
+          </h3>
+
+          <p class="section-text mt-3">
+            Call Noori Bangles directly for fast enquiry and product availability.
+          </p>
+
+          <p class="font-black text-[#111827] mt-5">
+            99518 95105
+          </p>
+        </a>
+
+        <a href="https://wa.me/919951895105" target="_blank" class="card rounded-[2rem] p-6">
+          <div
+            class="w-16 h-16 rounded-2xl flex items-center justify-center font-black text-xl mb-5"
+            style="background: var(--gold-soft);"
+          >
+            WA
+          </div>
+
+          <h3 class="brand-font text-3xl font-black">
+            WhatsApp Order
+          </h3>
+
+          <p class="section-text mt-3">
+            Send product enquiry and order details directly through WhatsApp.
+          </p>
+
+          <p class="font-black text-[#111827] mt-5">
+            Chat Now
+          </p>
+        </a>
+
+        <a href="products.html" class="card rounded-[2rem] p-6">
+          <div
+            class="w-16 h-16 rounded-2xl flex items-center justify-center font-black text-xl mb-5"
+            style="background: var(--gold-soft);"
+          >
+            🛍️
+          </div>
+
+          <h3 class="brand-font text-3xl font-black">
+            View Products
+          </h3>
+
+          <p class="section-text mt-3">
+            Browse latest products, check details and send selected product to WhatsApp.
+          </p>
+
+          <p class="font-black text-[#111827] mt-5">
+            Explore Collection
+          </p>
+        </a>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Location Placeholder -->
+  <section class="py-20">
+    <div class="max-w-7xl mx-auto px-4 grid lg:grid-cols-2 gap-10 items-center">
+
+      <div>
+        <p class="section-label">Store Location</p>
+
+        <h2 class="brand-font text-4xl md:text-5xl section-title mt-3">
+          Visit or Contact Noori Bangles
+        </h2>
+
+        <p class="section-text mt-5">
+          Add your exact store address here. You can also replace the location card with
+          a Google Maps embed later after finalizing the shop location.
+        </p>
+
+        <div class="mt-8 grid gap-4">
+          <div class="card rounded-[2rem] p-5">
+            <h3 class="font-black text-xl">
+              Address
+            </h3>
+            <p class="section-text mt-2">
+            Home, 40 Ward secretariat 295, Green Gardens, FCI Nagar, Marripalem, Visakhapatnam, Andhra Pradesh, India  .
+            </p>
+          </div>
+
+          <div class="card rounded-[2rem] p-5">
+            <h3 class="font-black text-xl">
+              Landmark
+            </h3>
+            <p class="section-text mt-2">
+               Green Gardens, FCI Nagar, Marripalem, Visakhapatnam, Andhra Pradesh, India  .
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="card rounded-[2.5rem] p-5">
+        <div
+          class="rounded-[2rem] min-h-[360px] flex items-center justify-center text-center p-8"
+          style="background: linear-gradient(135deg, #fff8e8, #fff0b8); border: 1px solid var(--border);"
+        >
+          <div>
+            <div
+              class="w-20 h-20 mx-auto rounded-full flex items-center justify-center text-3xl mb-5"
+              style="background: white; border: 1px solid var(--border);"
+            >
+              📍
+            </div>
+
+            <h3 class="brand-font text-4xl font-black">
+              Map Location
+            </h3>
+
+            <p class="section-text mt-3 max-w-md">
+              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7223.966163324589!2d83.251182!3d17.7444451!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a395d7d4873e30b%3A0x5fc560e1aea4c1b2!2s40%20Ward%20secretariat%20295!5e1!3m2!1sen!2sin!4v1781523191120!5m2!1sen!2sin" width="500" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="py-20 bg-white border-y" style="border-color: var(--border);">
+    <div class="max-w-7xl mx-auto px-4">
+      <div class="relative overflow-hidden rounded-[2.5rem] bg-[#111827] text-white p-8 md:p-14 text-center shadow-xl">
+
+        <div
+          class="absolute -top-20 -left-20 w-72 h-72 rounded-full blur-3xl opacity-20"
+          style="background: var(--gold);"
+        ></div>
+
+        <div class="relative">
+          <p class="text-sm font-black uppercase tracking-[0.25em] text-white/70">
+            Quick Contact
+          </p>
+
+          <h2 class="brand-font text-4xl md:text-5xl font-black mt-3 text-white">
+            Need Product Details?
+          </h2>
+
+          <p class="text-white/75 max-w-2xl mx-auto mt-5 leading-7">
+            Contact Noori Bangles directly through call or WhatsApp for product enquiry.
+          </p>
+
+          <div class="mt-8 flex justify-center flex-wrap gap-4">
+            <a href="tel:9951895105" class="btn btn-white px-8 py-4">
+              Call: 99518 95105
+            </a>
+
+            <a href="https://wa.me/919951895105" target="_blank" class="btn btn-gold px-8 py-4">
+              WhatsApp Now
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-white border-t" style="border-color: var(--border);">
+    <div class="max-w-7xl mx-auto px-4 py-12 grid grid-cols-2 lg:grid-cols-4 gap-8">
+
+      <div class="col-span-2">
+        <h2 class="brand-font text-3xl font-black">
+          Noori Bangles
+        </h2>
+
+        <p class="section-text mt-4 max-w-md">
+          Premium ladies emporium for bangles, jewellery, cosmetics, lipsticks,
+          nail polish, hair accessories and girls fashion items.
+        </p>
+      </div>
+
+      <div>
+        <h3 class="font-black mb-4">Pages</h3>
+        <div class="grid gap-3 text-sm font-semibold text-[#374151]">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="services.html">Services</a>
+          <a href="products.html">Products</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+
+      <div>
+        <h3 class="font-black mb-4">Contact</h3>
+        <div class="grid gap-3 text-sm font-semibold text-[#374151]">
+          <a href="tel:9951895105">99518 95105</a>
+          <a href="https://wa.me/919951895105" target="_blank">WhatsApp Order</a>
+        </div>
+      </div>
+
+    </div>
+     <div class="border-t" style="border-color: var(--border);">
+      <div class="max-w-7xl mx-auto px-4 py-5 flex flex-col md:flex-row items-center justify-between gap-3 text-sm font-semibold muted-text">
+        <p>© 2026 Noori Bangles. All rights reserved.</p>
+        <p>Premium ladies shopping experience.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Mobile Buttons -->
+  <div class="fixed bottom-4 left-4 right-4 z-50 md:hidden grid grid-cols-2 gap-3">
+    <a href="tel:9951895105" class="btn btn-white py-4 shadow-xl">
+      Call Now
+    </a>
+
+    <a href="https://wa.me/919951895105" target="_blank" class="btn btn-dark py-4 shadow-xl">
+      WhatsApp
+    </a>
+  </div>
+
+  <script>
+    const menuBtn = document.getElementById("menuBtn");
+    const mobileMenu = document.getElementById("mobileMenu");
+
+    menuBtn.addEventListener("click", () => {
+      mobileMenu.classList.toggle("hidden");
+    });
+
+    const contactForm = document.getElementById("contactForm");
+
+    contactForm.addEventListener("submit", function (event) {
+      event.preventDefault();
+
+      const name = document.getElementById("nameInput").value.trim();
+      const phone = document.getElementById("phoneInput").value.trim();
+      const interest = document.getElementById("interestInput").value;
+      const purpose = document.getElementById("purposeInput").value;
+      const message = document.getElementById("messageInput").value.trim();
+
+      const whatsappMessage = `
+Hi Noori Bangles,
+
+I want to contact you.
+
+Name: ${name}
+Phone: ${phone}
+Product Interest: ${interest}
+Purpose: ${purpose}
+
+Message:
+${message || "Please send more product details."}
+      `;
+
+      const whatsappUrl = `https://wa.me/919951895105?text=${encodeURIComponent(whatsappMessage)}`;
+
+      window.open(whatsappUrl, "_blank");
+    });
+  </script>
+
+</body>
+</html>
